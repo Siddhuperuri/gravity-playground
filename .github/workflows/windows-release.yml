@@ -1,0 +1,88 @@
+name: Windows release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
+  pull_request:
+
+jobs:
+  build:
+    # Not windows-latest: that image now has Visual Studio 2026 only.
+    runs-on: windows-2022
+    timeout-minutes: 60
+    permissions:
+      contents: write  # to publish the release
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Configure
+        run: cmake -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release --parallel
+
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: Stage package
+        run: cmake --install build --config Release --prefix dist/GravityPlayground
+
+      - name: Check that only Windows DLLs are needed
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $dumpbin = & $vswhere -latest -products * -find 'VC\Tools\MSVC\**\bin\Hostx64\x64\dumpbin.exe' | Select-Object -Last 1
+          $output = & $dumpbin /dependents dist/GravityPlayground/GravityPlayground.exe
+          if ($LASTEXITCODE -ne 0) { throw "dumpbin failed: $output" }
+          $dlls = $output | Where-Object { $_ -match '^\s+(\S+\.dll)\s*$' } | ForEach-Object { $_.Trim() }
+          $dlls
+          if (-not $dlls) { throw 'dumpbin listed no DLLs, so nothing was checked.' }
+          $windows = '^(KERNEL32|USER32|GDI32|OPENGL32|COMDLG32|SHELL32|ADVAPI32|OLE32|IMM32|DWMAPI)\.dll$'
+          $foreign = $dlls | Where-Object { $_ -notmatch $windows }
+          if ($foreign) { throw "Not part of every Windows PC: $($foreign -join ', ')" }
+
+      - name: Compress
+        shell: pwsh
+        run: Compress-Archive -Path dist/GravityPlayground -DestinationPath GravityPlayground-win64.zip
+
+      - name: Build the installer
+        shell: pwsh
+        run: |
+          $version = (Select-String -Path CMakeLists.txt -Pattern 'project\(GravityPlayground VERSION ([\d.]+)').Matches[0].Groups[1].Value
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" installer\GravityPlayground.iss "/DAppVersion=$version"
+          if ($LASTEXITCODE -ne 0) { throw 'Inno Setup failed.' }
+
+      - name: Install, start and uninstall it
+        shell: pwsh
+        run: |
+          $folder = "$env:RUNNER_TEMP\installed"
+          $setup = Start-Process .\GravityPlayground-Setup-win64.exe "/VERYSILENT /SUPPRESSMSGBOXES /CURRENTUSER /DIR=`"$folder`"" -Wait -PassThru
+          if ($setup.ExitCode -ne 0) { throw "Setup ended with $($setup.ExitCode)." }
+          $models = (Get-ChildItem "$folder\assets\models\*.glb").Count
+          if (-not (Test-Path "$folder\GravityPlayground.exe") -or $models -ne 15) { throw "Files are missing: $models models." }
+          $command = (Get-ItemProperty 'HKCU:\Software\Classes\GravityPlayground.Scene\shell\open\command').'(default)'
+          if ($command -notlike "*$folder*") { throw "Scenes are not associated: $command" }
+          Set-Content "$folder\assets\models\mine.glb" 'added by the user'
+          $remove = Start-Process "$folder\unins000.exe" '/VERYSILENT /SUPPRESSMSGBOXES' -Wait -PassThru
+          if ($remove.ExitCode -ne 0) { throw "The uninstaller ended with $($remove.ExitCode)." }
+          if (-not (Test-Path "$folder\assets\models\mine.glb")) { throw 'The uninstaller removed a file of the user.' }
+          if (Test-Path 'HKCU:\Software\Classes\GravityPlayground.Scene') { throw 'The association was left behind.' }
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: GravityPlayground-win64
+          path: |
+            GravityPlayground-win64.zip
+            GravityPlayground-Setup-win64.exe
+          if-no-files-found: error
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          files: |
+            GravityPlayground-win64.zip
+            GravityPlayground-Setup-win64.exe
+          generate_release_notes: true
+          fail_on_unmatched_files: true

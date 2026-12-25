@@ -1,0 +1,8558 @@
+{
+ "app": "GravityPlayground",
+ "schemaVersion": 1,
+ "simulation": {
+  "elapsedTime": 0.0,
+  "fixedDt": 3600.0,
+  "timeScale": 432000.0,
+  "accumulator": 0.0,
+  "paused": false,
+  "softeningLength": 100000.0,
+  "gravityScale": 1.0,
+  "integrator": "VelocityVerlet",
+  "solver": "Direct",
+  "barnesHutTheta": 0.55,
+  "collisionMode": "Merge",
+  "restitution": 0.8,
+  "fragmentSpeedThreshold": 5000.0,
+  "fragmentCount": 6,
+  "minFragmentMass": 1e+15,
+  "autoSolver": true,
+  "autoStep": true,
+  "manualStep": 3600.0,
+  "inspiral": true,
+  "tidalDisruption": true,
+  "blastPushes": true
+ },
+ "camera": {
+  "position": [
+   0.0,
+   0.0
+  ],
+  "zoom": 7.236111111111111e-10
+ },
+ "backgroundStars": true,
+ "phenomena": [],
+ "bodies": [
+  {
+   "id": 1,
+   "position": [
+    -1067401455.1471056,
+    -418140696.166498
+   ],
+   "velocity": [
+    9.31171152737623,
+    -12.807506509694656
+   ],
+   "mass": 1.989e+30,
+   "density": 1408.0,
+   "radius": 696061863.1776423,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Sun",
+    "type": "Star",
+    "modelingKind": "Physical",
+    "color": [
+     1.0,
+     0.7799999713897705,
+     0.3499999940395355,
+     1.0
+    ],
+    "glowIntensity": 1.7999999523162842,
+    "temperatureK": 5772.0,
+    "modelPath": "Sun_1_1391000.glb",
+    "axialTiltDeg": 7.25,
+    "spinRateRadPerSec": 2.9030759378656512e-06,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 2,
+   "position": [
+    -20360132798.246635,
+    -67481864480.37133
+   ],
+   "velocity": [
+    37206.559461646255,
+    -11354.024053590509
+   ],
+   "mass": 3.3011e+23,
+   "density": 5427.0,
+   "radius": 2439701.818462868,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Mercury",
+    "type": "TerrestrialPlanet",
+    "modelingKind": "Physical",
+    "color": [
+     0.6200000047683716,
+     0.5799999833106995,
+     0.5400000214576721,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 440.0,
+    "modelPath": "Mercury_1_4878.glb",
+    "axialTiltDeg": 0.03400000184774399,
+    "spinRateRadPerSec": 1.2399326578815817e-06,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 3,
+   "position": [
+    -108702929792.66498,
+    -5269097177.267954
+   ],
+   "velocity": [
+    1408.8080686660894,
+    -35161.50069532327
+   ],
+   "mass": 4.8675e+24,
+   "density": 5243.0,
+   "radius": 6051724.716065258,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Venus",
+    "type": "TerrestrialPlanet",
+    "modelingKind": "Physical",
+    "color": [
+     0.9300000071525574,
+     0.800000011920929,
+     0.550000011920929,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 737.0,
+    "modelPath": "Venus_1_12103.glb",
+    "axialTiltDeg": 177.36000061035156,
+    "spinRateRadPerSec": 2.9924206046416657e-07,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 4,
+   "position": [
+    -27576514921.656075,
+    144275086765.09113
+   ],
+   "velocity": [
+    -29781.608526696495,
+    -5504.850934843628
+   ],
+   "mass": 5.97219e+24,
+   "density": 5515.0,
+   "radius": 6370396.9770343285,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Earth",
+    "type": "TerrestrialPlanet",
+    "modelingKind": "Physical",
+    "color": [
+     0.30000001192092896,
+     0.6499999761581421,
+     1.0,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 288.0,
+    "modelPath": "EarthClouds_1_12756.glb",
+    "axialTiltDeg": 23.440000534057617,
+    "spinRateRadPerSec": 7.292106602108106e-05,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 5,
+   "position": [
+    -27192114921.656075,
+    144275086765.09113
+   ],
+   "velocity": [
+    -29781.608526696495,
+    -4480.300660898546
+   ],
+   "mass": 7.34767309e+22,
+   "density": 3344.0,
+   "radius": 1737527.348932114,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Moon",
+    "type": "Moon",
+    "modelingKind": "Physical",
+    "color": [
+     0.75,
+     0.7400000095367432,
+     0.7200000286102295,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 250.0,
+    "modelPath": "Moon_NASA_LRO_15k_Grid_Small.glb",
+    "axialTiltDeg": 6.679999828338623,
+    "spinRateRadPerSec": 2.661698999872897e-06,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 6,
+   "position": [
+    207036871489.6934,
+    -2475398302.6322064
+   ],
+   "velocity": [
+    1167.630830936823,
+    26293.619902260525
+   ],
+   "mass": 6.4171e+23,
+   "density": 3934.0,
+   "radius": 3389523.225279746,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Mars",
+    "type": "TerrestrialPlanet",
+    "modelingKind": "Physical",
+    "color": [
+     0.949999988079071,
+     0.44999998807907104,
+     0.25,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 210.0,
+    "modelPath": "24881_Mars_1_6792.glb",
+    "axialTiltDeg": 25.190000534057617,
+    "spinRateRadPerSec": 7.088235724950209e-05,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 7,
+   "position": [
+    597243231402.8767,
+    440285428595.15314
+   ],
+   "velocity": [
+    -7909.644530238491,
+    11131.859609530364
+   ],
+   "mass": 1.89813e+27,
+   "density": 1326.0,
+   "radius": 69914073.47889906,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Jupiter",
+    "type": "GasGiant",
+    "modelingKind": "Physical",
+    "color": [
+     0.8500000238418579,
+     0.7200000286102295,
+     0.5600000023841858,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 165.0,
+    "modelPath": "Jupiter_1_142984.glb",
+    "axialTiltDeg": 3.130000114440918,
+    "spinRateRadPerSec": 0.00017585181922186166,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 8,
+   "position": [
+    959668187625.3153,
+    979280680063.1544
+   ],
+   "velocity": [
+    -7408.811876431329,
+    6728.3362319894995
+   ],
+   "mass": 5.6832e+26,
+   "density": 687.0,
+   "radius": 58234792.337090485,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Saturn",
+    "type": "GasGiant",
+    "modelingKind": "Physical",
+    "color": [
+     0.8999999761581421,
+     0.800000011920929,
+     0.6000000238418579,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 134.0,
+    "modelPath": "Saturn_1_120536.glb",
+    "axialTiltDeg": 26.729999542236328,
+    "spinRateRadPerSec": 0.0001637884124647826,
+    "spinAngleRad": 0.0,
+    "hasRings": true,
+    "modelBodyFraction": 0.42899999022483826,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 9,
+   "position": [
+    2157182397195.8855,
+    -2055606802129.0315
+   ],
+   "velocity": [
+    4653.609650332127,
+    4599.776337770249
+   ],
+   "mass": 8.6811e+25,
+   "density": 1270.0,
+   "radius": 25364568.366639584,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Uranus",
+    "type": "IceGiant",
+    "modelingKind": "Physical",
+    "color": [
+     0.6200000047683716,
+     0.8500000238418579,
+     0.8799999952316284,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 76.0,
+    "modelPath": "Uranus_1_51118.glb",
+    "axialTiltDeg": 97.7699966430664,
+    "spinRateRadPerSec": 0.00010123719403054565,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 10,
+   "position": [
+    2512669793579.279,
+    -3739470500818.6846
+   ],
+   "velocity": [
+    4484.900044832192,
+    3051.290562531882
+   ],
+   "mass": 1.02409e+26,
+   "density": 1638.0,
+   "radius": 24621350.627459794,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Neptune",
+    "type": "IceGiant",
+    "modelingKind": "Physical",
+    "color": [
+     0.3499999940395355,
+     0.5,
+     0.949999988079071,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 72.0,
+    "modelPath": "Neptune_1_49528.glb",
+    "axialTiltDeg": 28.31999969482422,
+    "spinRateRadPerSec": 0.00010833825217559934,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 11,
+   "position": [
+    302076283569.07074,
+    223107354754.7148
+   ],
+   "velocity": [
+    -9873.89392239828,
+    15201.319244012286
+   ],
+   "mass": 2.59e+20,
+   "density": 3456.0,
+   "radius": 261544.62964645325,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Vesta",
+    "type": "Asteroid",
+    "modelingKind": "Physical",
+    "color": [
+     0.6800000071525574,
+     0.6399999856948853,
+     0.5799999833106995,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 200.0,
+    "modelPath": "Vesta_1_100.glb",
+    "axialTiltDeg": 29.0,
+    "spinRateRadPerSec": 0.00032671832013875246,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 12,
+   "position": [
+    144481791408.3706,
+    -79062276225.93893
+   ],
+   "velocity": [
+    8211.742294834965,
+    27369.10314870311
+   ],
+   "mass": 73290000000.0,
+   "density": 1190.0,
+   "radius": 244.98324541844661,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Bennu",
+    "type": "Asteroid",
+    "modelingKind": "Physical",
+    "color": [
+     0.41999998688697815,
+     0.41999998688697815,
+     0.4399999976158142,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "Bennu_1_1.glb",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 13,
+   "position": [
+    260980218088.64056,
+    -79201738188.52046
+   ],
+   "velocity": [
+    -5886.8903313289,
+    26050.029726083634
+   ],
+   "mass": 9982000000000.0,
+   "density": 533.0,
+   "radius": 1647.4057686488998,
+   "isStatic": false,
+   "affectsGravity": true,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Comet 67P",
+    "type": "Comet",
+    "modelingKind": "Physical",
+    "color": [
+     0.6000000238418579,
+     0.75,
+     0.8500000238418579,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 200.0,
+    "modelPath": "esa_rosetta_-_comet_67p_3d_printable.glb",
+    "axialTiltDeg": 52.0,
+    "spinRateRadPerSec": 0.00014070355973672122,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": false
+   }
+  },
+  {
+   "id": 14,
+   "position": [
+    386760178195.0805,
+    -122988260589.9473
+   ],
+   "velocity": [
+    7469.73409042337,
+    16787.55540020369
+   ],
+   "mass": 1562069392699.7283,
+   "density": 1812.0372770354152,
+   "radius": 590.4025101965431,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5837498307228088,
+     0.5428873300552368,
+     0.49618735909461975,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 15,
+   "position": [
+    -21609022519.162975,
+    393742278083.9436
+   ],
+   "velocity": [
+    -18355.777216731844,
+    -836.0425799409176
+   ],
+   "mass": 5399484481121.258,
+   "density": 2167.417222633958,
+   "radius": 840.9568697444654,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6303344964981079,
+     0.586211085319519,
+     0.5357843637466431,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 16,
+   "position": [
+    214241399268.22003,
+    -210086327384.34985
+   ],
+   "velocity": [
+    16271.257454915865,
+    14176.77716278835
+   ],
+   "mass": 129665116003.11229,
+   "density": 3439.81969403103,
+   "radius": 208.0014144815838,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6665996313095093,
+     0.6199376583099365,
+     0.5666096806526184,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 17,
+   "position": [
+    22281270192.82725,
+    -309121411182.79834
+   ],
+   "velocity": [
+    20759.670597512482,
+    2144.704210417566
+   ],
+   "mass": 231020188598.55948,
+   "density": 3484.4231284223497,
+   "radius": 251.07885858472548,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.505021333694458,
+     0.4696698486804962,
+     0.42926815152168274,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 18,
+   "position": [
+    358667045626.5485,
+    -249377068583.2136
+   ],
+   "velocity": [
+    8747.576434371602,
+    14320.663730477927
+   ],
+   "mass": 103307682002.86104,
+   "density": 2363.890042062849,
+   "radius": 218.51046715938452,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.45691871643066406,
+     0.42493441700935364,
+     0.38838091492652893,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 19,
+   "position": [
+    219078351435.45074,
+    -331906195434.5205
+   ],
+   "velocity": [
+    15789.601139213533,
+    8602.394408431199
+   ],
+   "mass": 190102454728.81317,
+   "density": 1593.3313365094364,
+   "radius": 305.39669955513773,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5376433730125427,
+     0.5000083446502686,
+     0.456996887922287,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 20,
+   "position": [
+    -202326541998.63672,
+    324736970614.4035
+   ],
+   "velocity": [
+    -16044.18592526251,
+    -10081.7019383363
+   ],
+   "mass": 151779413695.5962,
+   "density": 3070.3519200906157,
+   "radius": 227.6732646246765,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6355158090591431,
+     0.591029703617096,
+     0.5401884317398071,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 21,
+   "position": [
+    -379570125707.0006,
+    -298229642582.4643
+   ],
+   "velocity": [
+    9354.122692238847,
+    -13919.371335071284
+   ],
+   "mass": 1530485238543.881,
+   "density": 2433.5257969796658,
+   "radius": 531.4978684748711,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.46393513679504395,
+     0.4314596951007843,
+     0.39434486627578735,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 22,
+   "position": [
+    -303248316257.3192,
+    118397866184.91888
+   ],
+   "velocity": [
+    -5949.76450383076,
+    -19940.91434662837
+   ],
+   "mass": 796156612858.5453,
+   "density": 1630.1031885668635,
+   "radius": 488.5379062771275,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4539794921875,
+     0.42220091819763184,
+     0.38588258624076843,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 23,
+   "position": [
+    250710700556.667,
+    -256725706497.5204
+   ],
+   "velocity": [
+    13829.81922283202,
+    15096.778156216847
+   ],
+   "mass": 4138040133266.614,
+   "density": 2270.8330121822655,
+   "radius": 757.7168817248075,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5413841605186462,
+     0.5034872889518738,
+     0.460176557302475,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 24,
+   "position": [
+    315794447633.5612,
+    278198269964.5171
+   ],
+   "velocity": [
+    -11854.713944829911,
+    13577.9876879855
+   ],
+   "mass": 303424704782.92725,
+   "density": 2380.304983817041,
+   "radius": 312.20743477014827,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6549790501594543,
+     0.6091305017471313,
+     0.5567322373390198,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 25,
+   "position": [
+    -2243412438.4115105,
+    -440675674454.3674
+   ],
+   "velocity": [
+    17778.914046537895,
+    -1029.1495394904184
+   ],
+   "mass": 117159374984.86241,
+   "density": 1846.729294396937,
+   "radius": 247.41635216047825,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7227961421012878,
+     0.6722004413604736,
+     0.6143767237663269,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 26,
+   "position": [
+    -249268017350.29907,
+    -366618681109.6035
+   ],
+   "velocity": [
+    14029.344244966042,
+    -9865.594246036932
+   ],
+   "mass": 3241326779955.351,
+   "density": 2123.422146309167,
+   "radius": 714.2758311022492,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5775467753410339,
+     0.5371184945106506,
+     0.4909147620201111,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 27,
+   "position": [
+    -71369166689.89511,
+    -444848599598.9008
+   ],
+   "velocity": [
+    16293.149061087677,
+    -2429.1743779364588
+   ],
+   "mass": 234265815605.24368,
+   "density": 1562.6265835016966,
+   "radius": 329.55029210692715,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7408753633499146,
+     0.6890140771865845,
+     0.6297440528869629,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 28,
+   "position": [
+    -380894929740.90375,
+    -271410737036.69406
+   ],
+   "velocity": [
+    10769.168965196945,
+    -13365.717198460774
+   ],
+   "mass": 617021735350.4219,
+   "density": 3289.654700551182,
+   "radius": 355.1025952630141,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7279976606369019,
+     0.6770378351211548,
+     0.618798017501831,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 29,
+   "position": [
+    -137336988144.30582,
+    393574232913.9139
+   ],
+   "velocity": [
+    -15390.15675663055,
+    -6616.014324468939
+   ],
+   "mass": 150309004636.7835,
+   "density": 2640.8879519440234,
+   "radius": 238.62474177124312,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5087948441505432,
+     0.4731792211532593,
+     0.43247562646865845,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 30,
+   "position": [
+    -396101138062.4193,
+    -159655724262.44214
+   ],
+   "velocity": [
+    6370.078657097064,
+    -15065.373556611341
+   ],
+   "mass": 4887285398464.196,
+   "density": 2277.354575227946,
+   "radius": 800.1710093261672,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6741960048675537,
+     0.6270022988319397,
+     0.5730665922164917,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 31,
+   "position": [
+    251214438672.31604,
+    -351855670128.9058
+   ],
+   "velocity": [
+    15123.719768605211,
+    8282.552119803302
+   ],
+   "mass": 517019175372.5288,
+   "density": 3430.5106215178967,
+   "radius": 330.13108887968383,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5342803597450256,
+     0.49688073992729187,
+     0.45413830876350403,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 32,
+   "position": [
+    219307637350.53543,
+    272343583905.68146
+   ],
+   "velocity": [
+    -15169.093420401057,
+    11635.807601313682
+   ],
+   "mass": 391333486787.97205,
+   "density": 3104.393965564668,
+   "radius": 311.0478407471015,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4995800852775574,
+     0.4646094739437103,
+     0.42464306950569153,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 33,
+   "position": [
+    253820607256.35358,
+    225773377849.20657
+   ],
+   "velocity": [
+    -12641.251473494503,
+    16685.216936671
+   ],
+   "mass": 3503398530089.549,
+   "density": 2289.763033390045,
+   "radius": 714.8311424688777,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5096147060394287,
+     0.4739416837692261,
+     0.4331725239753723,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 34,
+   "position": [
+    -142520961095.51553,
+    438143429617.7575
+   ],
+   "velocity": [
+    -16150.182516454593,
+    -5188.650899356754
+   ],
+   "mass": 249853136702.74152,
+   "density": 2913.714684545994,
+   "radius": 273.55819195765514,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6634025573730469,
+     0.6169643998146057,
+     0.5638921856880188,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 35,
+   "position": [
+    -433541114098.53064,
+    44151818782.73728
+   ],
+   "velocity": [
+    178.9168521202207,
+    -17239.92856743478
+   ],
+   "mass": 140633663910.65768,
+   "density": 3352.601755876094,
+   "radius": 215.54580322669628,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.557539701461792,
+     0.518511950969696,
+     0.47390875220298767,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 36,
+   "position": [
+    -49608951328.496796,
+    -509869763930.4957
+   ],
+   "velocity": [
+    15364.942424815026,
+    116.24242724391002
+   ],
+   "mass": 5012762746809.24,
+   "density": 2746.596250217408,
+   "radius": 758.1082787917362,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5848352313041687,
+     0.5438967943191528,
+     0.49710994958877563,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 37,
+   "position": [
+    -346090317369.16235,
+    164742922081.37482
+   ],
+   "velocity": [
+    -8154.054674425913,
+    -16709.326166238545
+   ],
+   "mass": 418759472158.1541,
+   "density": 2837.682513985783,
+   "radius": 327.8214826232401,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5475549697875977,
+     0.5092261433601379,
+     0.46542173624038696,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 38,
+   "position": [
+    -314345742424.0166,
+    322788219349.5076
+   ],
+   "velocity": [
+    -11123.420136835743,
+    -12510.361033958547
+   ],
+   "mass": 354359093916.34814,
+   "density": 3274.425488896668,
+   "radius": 295.62418013899526,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6183730363845825,
+     0.5750869512557983,
+     0.5256171226501465,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 39,
+   "position": [
+    306427117274.89874,
+    -391168634034.5647
+   ],
+   "velocity": [
+    12766.440964078512,
+    9963.094223006403
+   ],
+   "mass": 2669866633723.661,
+   "density": 3197.8276381269097,
+   "radius": 584.1377887086014,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6782355308532715,
+     0.630759060382843,
+     0.5765002369880676,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 40,
+   "position": [
+    -63922639096.69377,
+    451160411147.135
+   ],
+   "velocity": [
+    -16737.031347703356,
+    -2937.6739315100526
+   ],
+   "mass": 325189597300.35785,
+   "density": 2487.591194920242,
+   "radius": 314.8398339458712,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.462130069732666,
+     0.4297809600830078,
+     0.392810583114624,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 41,
+   "position": [
+    41902677815.9197,
+    352267229773.1484
+   ],
+   "velocity": [
+    -18577.597190315755,
+    2089.6840873965034
+   ],
+   "mass": 112418620348.15671,
+   "density": 2378.6730146966875,
+   "radius": 224.28744590229672,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4823674261569977,
+     0.44860172271728516,
+     0.4100123345851898,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 42,
+   "position": [
+    -68121391917.043396,
+    412786372855.784
+   ],
+   "velocity": [
+    -17994.000274313592,
+    -517.8382822497942
+   ],
+   "mass": 892771769963.4371,
+   "density": 2128.711962606758,
+   "radius": 464.34949727046114,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6189826726913452,
+     0.5756539106369019,
+     0.526135265827179,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 43,
+   "position": [
+    113160504184.59024,
+    367548404580.74615
+   ],
+   "velocity": [
+    -16501.873898537757,
+    4995.1338463021075
+   ],
+   "mass": 315198730417.9145,
+   "density": 2708.8347552344203,
+   "radius": 302.8571136959338,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5731148719787598,
+     0.5329968333244324,
+     0.48714765906333923,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 44,
+   "position": [
+    -98850184256.18387,
+    351998666757.5147
+   ],
+   "velocity": [
+    -18038.380061398308,
+    -5163.192661456687
+   ],
+   "mass": 7686119733246.605,
+   "density": 1653.959825169295,
+   "radius": 1035.2165187197947,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6296596527099609,
+     0.585583508014679,
+     0.5352107286453247,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 45,
+   "position": [
+    473617268388.4974,
+    -24486051585.021786
+   ],
+   "velocity": [
+    1240.0252821171105,
+    16599.484569884746
+   ],
+   "mass": 7234279698447.055,
+   "density": 2748.708088416606,
+   "radius": 856.4973469369938,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6924360990524292,
+     0.6439656019210815,
+     0.5885707139968872,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 46,
+   "position": [
+    431478960623.9595,
+    -191348709221.08054
+   ],
+   "velocity": [
+    6990.161424643772,
+    15176.59805452192
+   ],
+   "mass": 818595101647.8871,
+   "density": 3107.3441631160676,
+   "radius": 397.6769246222514,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5155321359634399,
+     0.4794448912143707,
+     0.43820232152938843,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 47,
+   "position": [
+    -281384349557.45026,
+    -359916986782.9418
+   ],
+   "velocity": [
+    12210.693201074775,
+    -12370.483748348122
+   ],
+   "mass": 1198628179502.9756,
+   "density": 2148.690044414252,
+   "radius": 510.6704180509099,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.692232072353363,
+     0.6437758207321167,
+     0.5883972644805908,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 48,
+   "position": [
+    349858518009.2266,
+    67825970261.55684
+   ],
+   "velocity": [
+    -2990.81615686037,
+    19379.95034561392
+   ],
+   "mass": 6511137923207.361,
+   "density": 1720.103845000267,
+   "radius": 966.8027409757415,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5316396951675415,
+     0.4944249093532562,
+     0.45189374685287476,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 49,
+   "position": [
+    247240656297.96933,
+    -190557055304.9296
+   ],
+   "velocity": [
+    13586.935162021251,
+    15548.410893131328
+   ],
+   "mass": 4325432463758.428,
+   "density": 2205.1377054303885,
+   "radius": 776.5481754232344,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7082191705703735,
+     0.6586438417434692,
+     0.601986289024353,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 50,
+   "position": [
+    -173196987293.3064,
+    371085090376.7556
+   ],
+   "velocity": [
+    -16425.279466449378,
+    -7172.046778888777
+   ],
+   "mass": 1169981095891.4575,
+   "density": 2334.822002798319,
+   "radius": 492.73357095705666,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5954489707946777,
+     0.5537675619125366,
+     0.506131649017334,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 51,
+   "position": [
+    315934131420.9956,
+    -174172038742.74457
+   ],
+   "velocity": [
+    9530.450563947614,
+    16648.857875881058
+   ],
+   "mass": 473402278958.6192,
+   "density": 1988.2510411553085,
+   "radius": 384.4945357053479,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7328729033470154,
+     0.6815717816352844,
+     0.6229419708251953,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 52,
+   "position": [
+    -402126940585.3442,
+    -2369271964.439794
+   ],
+   "velocity": [
+    -433.9595859668222,
+    -18339.289227099092
+   ],
+   "mass": 1306784589300.9297,
+   "density": 2906.0379154980183,
+   "radius": 475.26741508504506,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5711508393287659,
+     0.5311703085899353,
+     0.4854782223701477,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 53,
+   "position": [
+    -386207872675.8894,
+    99392764405.42407
+   ],
+   "velocity": [
+    -5984.211826377993,
+    -16210.869287415584
+   ],
+   "mass": 8411909565761.388,
+   "density": 1993.7521270476282,
+   "radius": 1002.4089617137049,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5255346894264221,
+     0.4887472689151764,
+     0.4467045068740845,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 54,
+   "position": [
+    198896599101.89957,
+    328251548913.21564
+   ],
+   "velocity": [
+    -16341.63569469894,
+    7873.569498711026
+   ],
+   "mass": 197776122248.19394,
+   "density": 2069.680981338024,
+   "radius": 283.6137483957091,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7493221759796143,
+     0.6968696117401123,
+     0.6369238495826721,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 55,
+   "position": [
+    -168388776620.52292,
+    413184171482.3166
+   ],
+   "velocity": [
+    -16825.240595687337,
+    -6373.9786306025535
+   ],
+   "mass": 1012413763855.155,
+   "density": 2322.0740384422243,
+   "radius": 470.3969056187448,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4654436409473419,
+     0.4328625798225403,
+     0.39562711119651794,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 56,
+   "position": [
+    -181855582525.08932,
+    415045317720.04736
+   ],
+   "velocity": [
+    -16155.407646379072,
+    -6831.518494296713
+   ],
+   "mass": 1856533053812.857,
+   "density": 1979.1237795725465,
+   "radius": 607.2679673066741,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6542116403579712,
+     0.6084168553352356,
+     0.5560799241065979,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 57,
+   "position": [
+    -128426417354.95001,
+    -356518101544.1667
+   ],
+   "velocity": [
+    17588.629415539053,
+    -7531.697178067852
+   ],
+   "mass": 9360540236046.674,
+   "density": 2605.786176864058,
+   "radius": 950.0748965809985,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5226165652275085,
+     0.4860334098339081,
+     0.444224089384079,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 58,
+   "position": [
+    -37474469634.1145,
+    453590455267.61993
+   ],
+   "velocity": [
+    -16912.25794849454,
+    -1482.2897975280234
+   ],
+   "mass": 548667100167.4674,
+   "density": 1975.2750964835286,
+   "radius": 404.7599875514312,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5226479768753052,
+     0.486062616109848,
+     0.44425079226493835,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 59,
+   "position": [
+    -402233190367.70355,
+    -36193364474.003746
+   ],
+   "velocity": [
+    2585.498272451317,
+    -17887.866610052104
+   ],
+   "mass": 1839126725239.5015,
+   "density": 3466.846272815019,
+   "radius": 502.18394090241594,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6400589346885681,
+     0.5952548384666443,
+     0.5440500974655151,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 60,
+   "position": [
+    348985311748.02356,
+    -101782339066.39684
+   ],
+   "velocity": [
+    6178.508950047794,
+    16976.736256630174
+   ],
+   "mass": 3950847299596.783,
+   "density": 3170.6049889326096,
+   "radius": 667.5541480239751,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4952152669429779,
+     0.4605501890182495,
+     0.42093297839164734,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 61,
+   "position": [
+    229807834940.58212,
+    -380403279965.2968
+   ],
+   "velocity": [
+    14900.481071006954,
+    8533.665801007071
+   ],
+   "mass": 120656377812.68166,
+   "density": 3216.7176017537713,
+   "radius": 207.65843636167722,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6272678971290588,
+     0.5833591222763062,
+     0.5331777334213257,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 62,
+   "position": [
+    320122473880.7958,
+    25235477478.2565
+   ],
+   "velocity": [
+    -1013.0809436598378,
+    20095.808269139547
+   ],
+   "mass": 2644229030064.659,
+   "density": 2524.186105467379,
+   "radius": 630.0326106928167,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6928502917289734,
+     0.6443507671356201,
+     0.5889227390289307,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 63,
+   "position": [
+    -260387893308.49292,
+    -204160448006.6287
+   ],
+   "velocity": [
+    10848.37216633266,
+    -16955.139441998228
+   ],
+   "mass": 223219871013.1002,
+   "density": 3381.046522408724,
+   "radius": 250.72503405972506,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6572813391685486,
+     0.6112716794013977,
+     0.5586891770362854,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 64,
+   "position": [
+    151547104842.73636,
+    -490438281832.9273
+   ],
+   "velocity": [
+    15053.152626145855,
+    3956.7266539918296
+   ],
+   "mass": 4736092904355.287,
+   "density": 1775.0418782234192,
+   "radius": 860.4143930259532,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.652707040309906,
+     0.6070175766944885,
+     0.5548009872436523,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 65,
+   "position": [
+    309174069320.2344,
+    172136555371.4151
+   ],
+   "velocity": [
+    -9106.400433439941,
+    16938.02651425399
+   ],
+   "mass": 7069476232644.684,
+   "density": 2582.895948551595,
+   "radius": 867.7552291877926,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7132018208503723,
+     0.6632776856422424,
+     0.6062215566635132,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 66,
+   "position": [
+    409741512477.1691,
+    -152434981247.65875
+   ],
+   "velocity": [
+    5491.928371537091,
+    16395.18607117194
+   ],
+   "mass": 223825647227.92175,
+   "density": 3134.444397408515,
+   "radius": 257.3674126224765,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7446504831314087,
+     0.6925249695777893,
+     0.6329529285430908,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 67,
+   "position": [
+    356173221650.27106,
+    151462861271.8157
+   ],
+   "velocity": [
+    -7358.1434353695795,
+    16171.279505682396
+   ],
+   "mass": 304582233774.0926,
+   "density": 3492.5073981285095,
+   "radius": 275.1014468262231,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.47793084383010864,
+     0.4444756805896759,
+     0.406241238117218,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 68,
+   "position": [
+    269494087096.201,
+    -343669851873.41425
+   ],
+   "velocity": [
+    14018.686614021612,
+    11484.930903060185
+   ],
+   "mass": 5824688323049.201,
+   "density": 2766.2029238417745,
+   "radius": 795.1212286513982,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5066121220588684,
+     0.4711492657661438,
+     0.43062031269073486,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 69,
+   "position": [
+    -307914236825.84875,
+    -333585175365.2693
+   ],
+   "velocity": [
+    11908.89817250135,
+    -11962.190062796122
+   ],
+   "mass": 2830814112993.822,
+   "density": 3193.3222780935466,
+   "radius": 595.9273676883072,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7191330790519714,
+     0.668793797492981,
+     0.6112631559371948,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 70,
+   "position": [
+    -62726712339.29922,
+    -434234532344.60034
+   ],
+   "velocity": [
+    17644.353067537075,
+    -1634.564432886643
+   ],
+   "mass": 5964035061864.256,
+   "density": 2784.0632903389633,
+   "radius": 799.6945904801466,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7052785158157349,
+     0.65590900182724,
+     0.599486768245697,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 71,
+   "position": [
+    439650653804.55914,
+    65901559849.417046
+   ],
+   "velocity": [
+    -2369.83512013046,
+    17261.24296922988
+   ],
+   "mass": 6267702430122.926,
+   "density": 2837.976503651589,
+   "radius": 807.8616425161164,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6319287419319153,
+     0.5876937508583069,
+     0.5371394753456116,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 72,
+   "position": [
+    -304874131597.8535,
+    -171824664373.86664
+   ],
+   "velocity": [
+    9780.48627908733,
+    -16330.089839460923
+   ],
+   "mass": 7590438856036.883,
+   "density": 2827.0035246387124,
+   "radius": 862.2184444512814,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7420991659164429,
+     0.6901522278785706,
+     0.6307843327522278,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 73,
+   "position": [
+    -88936244808.90536,
+    348774429045.34436
+   ],
+   "velocity": [
+    -18837.962733979777,
+    -4739.676752999274
+   ],
+   "mass": 1251605835716.8435,
+   "density": 2471.227497328073,
+   "radius": 494.48760982939154,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6575685739517212,
+     0.6115387678146362,
+     0.5589333176612854,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 74,
+   "position": [
+    305863508918.7635,
+    264101938384.57465
+   ],
+   "velocity": [
+    -10385.37088648417,
+    13126.655034613525
+   ],
+   "mass": 224828051246.8173,
+   "density": 2924.358442425728,
+   "radius": 263.78115229271236,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.45542261004447937,
+     0.4235430359840393,
+     0.3871092200279236,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 75,
+   "position": [
+    -8276872636.48357,
+    -346070865035.9886
+   ],
+   "velocity": [
+    19572.076640818635,
+    -1377.7575378565496
+   ],
+   "mass": 3111593199293.367,
+   "density": 2232.937570195645,
+   "radius": 692.9031586714652,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6448898911476135,
+     0.5997475981712341,
+     0.5481564402580261,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 76,
+   "position": [
+    -409728506988.8851,
+    -160509138849.64044
+   ],
+   "velocity": [
+    7987.3609303334615,
+    -15314.215745168938
+   ],
+   "mass": 413163159322.563,
+   "density": 2636.617198586464,
+   "radius": 334.44802312436366,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6127620935440063,
+     0.5698687434196472,
+     0.5208477973937988,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 77,
+   "position": [
+    -311664584665.918,
+    -266775986176.93204
+   ],
+   "velocity": [
+    11540.145892989398,
+    -14366.9867109219
+   ],
+   "mass": 339160090029.66895,
+   "density": 2000.9236433543265,
+   "radius": 343.31691830112345,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5231968760490417,
+     0.48657310009002686,
+     0.4447173476219177,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 78,
+   "position": [
+    -420953283326.8546,
+    -111906535171.07803
+   ],
+   "velocity": [
+    5293.97575017151,
+    -15445.28777100722
+   ],
+   "mass": 940771822153.4565,
+   "density": 3284.0931066311896,
+   "radius": 408.94045591255394,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7218296527862549,
+     0.6713016033172607,
+     0.6135551929473877,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 79,
+   "position": [
+    395912230122.8212,
+    102455864550.80972
+   ],
+   "velocity": [
+    -5634.559117110538,
+    16218.1594214723
+   ],
+   "mass": 1012218312592.6093,
+   "density": 2790.206715464592,
+   "radius": 442.4352628786861,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6230711936950684,
+     0.5794562101364136,
+     0.5296105146408081,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 80,
+   "position": [
+    258767769970.66003,
+    270431257039.94714
+   ],
+   "velocity": [
+    -14300.151933544274,
+    11053.77957441933
+   ],
+   "mass": 288649319711.2627,
+   "density": 2944.904236122966,
+   "radius": 286.0247298478356,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5997580289840698,
+     0.5577749609947205,
+     0.5097943544387817,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 81,
+   "position": [
+    273796785385.54416,
+    -359803721028.42255
+   ],
+   "velocity": [
+    13647.540239112246,
+    10340.833687578555
+   ],
+   "mass": 1954090163622.079,
+   "density": 1587.2075553052127,
+   "radius": 664.8761518818948,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5031331777572632,
+     0.4679138660430908,
+     0.4276632070541382,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 82,
+   "position": [
+    412088059400.06775,
+    -181779351525.5436
+   ],
+   "velocity": [
+    7100.130469269698,
+    16255.555066303496
+   ],
+   "mass": 362343667702.35675,
+   "density": 3329.728776589036,
+   "radius": 296.17000255315713,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7150481939315796,
+     0.6649948358535767,
+     0.607791006565094,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 83,
+   "position": [
+    356524619887.31323,
+    328738745144.6578
+   ],
+   "velocity": [
+    -11154.130835737149,
+    12156.127241473388
+   ],
+   "mass": 7188481029332.64,
+   "density": 2161.5006159991026,
+   "radius": 925.9717118856457,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5784552693367004,
+     0.5379633903503418,
+     0.49168699979782104,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 84,
+   "position": [
+    -526749088219.74365,
+    -37973698615.5332
+   ],
+   "velocity": [
+    1485.8525901293672,
+    -15148.519817386838
+   ],
+   "mass": 9134045429313.941,
+   "density": 3206.0189098119736,
+   "radius": 879.4331376996718,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4726038873195648,
+     0.4395216107368469,
+     0.4017133116722107,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 85,
+   "position": [
+    -263741278044.03052,
+    -239256068940.32504
+   ],
+   "velocity": [
+    12101.726617714881,
+    -14866.104800161647
+   ],
+   "mass": 5038176168455.125,
+   "density": 2036.949709057808,
+   "radius": 838.9475519143575,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5450766086578369,
+     0.5069212317466736,
+     0.46331512928009033,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 86,
+   "position": [
+    -243812837335.17395,
+    -364003526591.4649
+   ],
+   "velocity": [
+    14046.410581369893,
+    -9484.321233246
+   ],
+   "mass": 615719522441.9312,
+   "density": 3372.3095497116446,
+   "radius": 351.9294634571917,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7032639384269714,
+     0.6540354490280151,
+     0.5977743864059448,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 87,
+   "position": [
+    -272905691842.0429,
+    -201490375237.27258
+   ],
+   "velocity": [
+    12775.339380395066,
+    -14711.05434675097
+   ],
+   "mass": 156441868762.9442,
+   "density": 1917.8374339826405,
+   "radius": 269.0404195199028,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6345021724700928,
+     0.5900869965553284,
+     0.5393268465995789,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 88,
+   "position": [
+    -211979853904.9159,
+    -278116285516.5036
+   ],
+   "velocity": [
+    15850.573100187621,
+    -10930.170979768685
+   ],
+   "mass": 322349725252.05646,
+   "density": 2536.6593124344945,
+   "radius": 311.88334542345547,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5385871529579163,
+     0.500886082649231,
+     0.45779910683631897,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 89,
+   "position": [
+    200787359449.83508,
+    382045699785.39264
+   ],
+   "velocity": [
+    -16695.92118181993,
+    7079.701136779072
+   ],
+   "mass": 2477601640759.587,
+   "density": 1773.2426561415195,
+   "radius": 693.5187921793131,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6607452034950256,
+     0.6144930720329285,
+     0.5616334676742554,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 90,
+   "position": [
+    361755718818.5384,
+    101638471662.43443
+   ],
+   "velocity": [
+    -6382.199587466249,
+    17357.384219023483
+   ],
+   "mass": 391760169962.6818,
+   "density": 3118.7223149463534,
+   "radius": 310.68359425072583,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5759342312812805,
+     0.5356188416481018,
+     0.4895441234111786,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 91,
+   "position": [
+    403738731835.09186,
+    65876538718.46788
+   ],
+   "velocity": [
+    -5194.613290087045,
+    17509.51697417358
+   ],
+   "mass": 6706271157880.188,
+   "density": 1663.18836575374,
+   "radius": 987.3785476754392,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6034027338027954,
+     0.5611645579338074,
+     0.5128923654556274,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 92,
+   "position": [
+    -414974417273.02936,
+    -20737889038.061634
+   ],
+   "velocity": [
+    863.6803539384438,
+    -18714.801903516836
+   ],
+   "mass": 244651513153.1581,
+   "density": 2799.9278604984283,
+   "radius": 275.27756517209536,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4712822735309601,
+     0.4382925033569336,
+     0.4005899429321289,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 93,
+   "position": [
+    310372279251.45184,
+    132694766473.97548
+   ],
+   "velocity": [
+    -9484.0020468773,
+    16813.56994979271
+   ],
+   "mass": 6025743979860.393,
+   "density": 3273.2343012467027,
+   "radius": 760.2941651737913,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5513985753059387,
+     0.5128006935119629,
+     0.46868881583213806,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 94,
+   "position": [
+    -255230012526.95474,
+    164171179875.3975
+   ],
+   "velocity": [
+    -12146.749172525426,
+    -18124.3022388383
+   ],
+   "mass": 753265803369.8612,
+   "density": 2656.5602822229266,
+   "radius": 407.54914755272034,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.651607871055603,
+     0.6059952974319458,
+     0.5538666844367981,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 95,
+   "position": [
+    -218619994137.1484,
+    232619252088.9104
+   ],
+   "velocity": [
+    -15644.14049608975,
+    -14141.011060015133
+   ],
+   "mass": 1216996330532.5752,
+   "density": 3463.6817858554423,
+   "radius": 437.7446946041226,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5359624028205872,
+     0.4984450340270996,
+     0.4555680453777313,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 96,
+   "position": [
+    -236206571341.41916,
+    189059439542.2707
+   ],
+   "velocity": [
+    -11452.79101289843,
+    -18247.383534006352
+   ],
+   "mass": 316594034953.1475,
+   "density": 1574.6963857673109,
+   "radius": 363.41743820811143,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.46165043115615845,
+     0.4293349087238312,
+     0.39240288734436035,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 97,
+   "position": [
+    308555906615.3679,
+    255660447452.2477
+   ],
+   "velocity": [
+    -12386.545296760685,
+    13544.28165298051
+   ],
+   "mass": 179523386870.0658,
+   "density": 2153.302477672696,
+   "radius": 271.0040583155137,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.606673002243042,
+     0.5642058849334717,
+     0.5156720876693726,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 98,
+   "position": [
+    -298130333232.3194,
+    -179007267254.00787
+   ],
+   "velocity": [
+    10795.249530462463,
+    -16550.142605283145
+   ],
+   "mass": 8521256859774.843,
+   "density": 2745.780946686864,
+   "radius": 904.863465070182,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5871795415878296,
+     0.5460769534111023,
+     0.4991026222705841,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 99,
+   "position": [
+    311391698644.21027,
+    -150720199255.26987
+   ],
+   "velocity": [
+    8589.94730017117,
+    17644.671670830256
+   ],
+   "mass": 1155338553283.4614,
+   "density": 2322.7078155614436,
+   "radius": 491.52094058696093,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6121905446052551,
+     0.5693371891975403,
+     0.5203619599342346,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 100,
+   "position": [
+    -218442998396.84592,
+    390796637955.7492
+   ],
+   "velocity": [
+    -14827.536909516379,
+    -8641.39142229536
+   ],
+   "mass": 184285360665.38138,
+   "density": 3451.7041500657797,
+   "radius": 233.59106190318784,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7408610582351685,
+     0.6890007853507996,
+     0.6297318935394287,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 101,
+   "position": [
+    42415579194.98397,
+    333794558856.5003
+   ],
+   "velocity": [
+    -19202.735567393796,
+    2394.4230464464845
+   ],
+   "mass": 3893788795112.152,
+   "density": 2297.641809564084,
+   "radius": 739.6061017932686,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5312497019767761,
+     0.494062215089798,
+     0.4515622556209564,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 102,
+   "position": [
+    271084208775.79248,
+    -239580816543.78894
+   ],
+   "velocity": [
+    12523.03899904783,
+    13093.992085098507
+   ],
+   "mass": 317483431685.0477,
+   "density": 1550.7014859467745,
+   "radius": 365.6240468018318,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5053001046180725,
+     0.4699290990829468,
+     0.4295051097869873,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 103,
+   "position": [
+    335507702862.88763,
+    69489159079.53679
+   ],
+   "velocity": [
+    -4900.524983618061,
+    20205.244762016668
+   ],
+   "mass": 2465746388240.997,
+   "density": 2876.9998005591333,
+   "radius": 589.2595840385763,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5726858973503113,
+     0.5325978994369507,
+     0.4867830276489258,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 104,
+   "position": [
+    -1111359623.5410786,
+    298956230763.4593
+   ],
+   "velocity": [
+    -22292.611452536243,
+    1249.4844705791916
+   ],
+   "mass": 766839476880.5604,
+   "density": 2000.485793221742,
+   "radius": 450.63694477685453,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5219362378120422,
+     0.4854007065296173,
+     0.44364580512046814,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 105,
+   "position": [
+    -256151384529.68506,
+    -285751080564.8832
+   ],
+   "velocity": [
+    13503.147421652267,
+    -11372.23878703482
+   ],
+   "mass": 2091196015607.0432,
+   "density": 3369.227996096015,
+   "radius": 529.1659741779013,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5339801907539368,
+     0.49660158157348633,
+     0.45388317108154297,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 106,
+   "position": [
+    -419618152417.3767,
+    -215161935066.52524
+   ],
+   "velocity": [
+    8278.177185993984,
+    -14111.776539754921
+   ],
+   "mass": 2061686670975.2458,
+   "density": 2608.708112500608,
+   "radius": 573.5476725066385,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5807018876075745,
+     0.5400527715682983,
+     0.493596613407135,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 107,
+   "position": [
+    -163448083072.01556,
+    296851046651.5558
+   ],
+   "velocity": [
+    -16556.430653374282,
+    -9914.889786152979
+   ],
+   "mass": 312940646685.9522,
+   "density": 2632.0744273252785,
+   "radius": 305.04112940760393,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5567917823791504,
+     0.5178163647651672,
+     0.47327303886413574,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 108,
+   "position": [
+    275131619329.0268,
+    -149179631399.85452
+   ],
+   "velocity": [
+    10087.450950481902,
+    18032.622384828715
+   ],
+   "mass": 482791199197.38965,
+   "density": 1732.1452856995165,
+   "radius": 405.2242928875179,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.47753971815109253,
+     0.4441119432449341,
+     0.4059087634086609,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 109,
+   "position": [
+    232155683709.76276,
+    284103927077.834
+   ],
+   "velocity": [
+    -14703.481048218324,
+    12090.436693302612
+   ],
+   "mass": 5139503421064.675,
+   "density": 3459.0210602618754,
+   "radius": 707.8802267272406,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6610973477363586,
+     0.6148205399513245,
+     0.5619327425956726,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 110,
+   "position": [
+    -195423015472.03665,
+    -268761587553.55966
+   ],
+   "velocity": [
+    16202.7328038106,
+    -11798.213052471621
+   ],
+   "mass": 3363015355651.545,
+   "density": 2483.2317451946437,
+   "radius": 686.3426646612627,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6920738816261292,
+     0.643628716468811,
+     0.5882627964019775,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 111,
+   "position": [
+    175109323630.60712,
+    -368160630218.7269
+   ],
+   "velocity": [
+    16103.84331239475,
+    7614.675885168803
+   ],
+   "mass": 737400286996.5282,
+   "density": 2799.5473612099886,
+   "radius": 397.6572986744774,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.569551408290863,
+     0.5296828150749207,
+     0.4841187000274658,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 112,
+   "position": [
+    -158810807439.9648,
+    -336126346561.6874
+   ],
+   "velocity": [
+    17794.88884896985,
+    -9469.01004690263
+   ],
+   "mass": 5934180816985.85,
+   "density": 1590.6080161221325,
+   "radius": 962.1357080691084,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5282680988311768,
+     0.491289347410202,
+     0.4490278959274292,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 113,
+   "position": [
+    -435368916436.0688,
+    277397620633.4898
+   ],
+   "velocity": [
+    -9126.09298752824,
+    -12500.85634533873
+   ],
+   "mass": 1014547818406.7719,
+   "density": 2502.079769503325,
+   "radius": 459.1566939595406,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7069469690322876,
+     0.6574606895446777,
+     0.6009049415588379,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 114,
+   "position": [
+    135863730861.93652,
+    351642068719.06616
+   ],
+   "velocity": [
+    -16708.97621427178,
+    6051.490754746438
+   ],
+   "mass": 1704913441371.1438,
+   "density": 1641.1374914459884,
+   "radius": 628.2843656995926,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7331674695014954,
+     0.6818457245826721,
+     0.6231923699378967,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 115,
+   "position": [
+    -405444427380.1499,
+    -241926231059.27344
+   ],
+   "velocity": [
+    8651.25193633934,
+    -14381.529773612458
+   ],
+   "mass": 1484400758180.127,
+   "density": 2772.807195317,
+   "radius": 503.7104512823157,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7320690751075745,
+     0.6808242201805115,
+     0.622258722782135,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 116,
+   "position": [
+    -211371614068.38535,
+    310412837919.91675
+   ],
+   "velocity": [
+    -14606.539078594904,
+    -12177.65549925442
+   ],
+   "mass": 1401955002693.434,
+   "density": 2786.576447542757,
+   "radius": 493.39131570239505,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4885500967502594,
+     0.45435160398483276,
+     0.41526758670806885,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 117,
+   "position": [
+    -80852105264.51135,
+    491287460497.8593
+   ],
+   "velocity": [
+    -15497.814230543227,
+    -2215.998491377409
+   ],
+   "mass": 7637119920525.469,
+   "density": 2751.879339572042,
+   "radius": 871.7739170372183,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5658307671546936,
+     0.5262226462364197,
+     0.48095616698265076,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 118,
+   "position": [
+    5098268160.6901655,
+    -461053558887.5609
+   ],
+   "velocity": [
+    17171.76406512642,
+    1801.7877625366705
+   ],
+   "mass": 259041127364.63678,
+   "density": 1891.5822706185281,
+   "radius": 319.75569812794265,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.532188355922699,
+     0.49493518471717834,
+     0.4523601233959198,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 119,
+   "position": [
+    -85581101147.2831,
+    366640860171.1155
+   ],
+   "velocity": [
+    -18437.065531466258,
+    -4134.501937766598
+   ],
+   "mass": 108753602292.42503,
+   "density": 1577.9262762516737,
+   "radius": 254.34475011857444,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.47833287715911865,
+     0.44484958052635193,
+     0.40658295154571533,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 120,
+   "position": [
+    -87303054628.30367,
+    327895911854.55634
+   ],
+   "velocity": [
+    -18575.489580552414,
+    -5554.712644090331
+   ],
+   "mass": 2048543911287.5698,
+   "density": 2137.9512581042945,
+   "radius": 611.5795516244496,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5656189918518066,
+     0.526025652885437,
+     0.4807761609554291,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 121,
+   "position": [
+    -370815806194.6543,
+    -60332142691.478294
+   ],
+   "velocity": [
+    3077.327064007602,
+    -18605.522547527165
+   ],
+   "mass": 4255366416181.619,
+   "density": 2021.3890606537461,
+   "radius": 795.0592239777816,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5345564484596252,
+     0.49713748693466187,
+     0.45437300205230713,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 122,
+   "position": [
+    -364914049004.00226,
+    -320911247074.4703
+   ],
+   "velocity": [
+    10334.809733198297,
+    -11790.894500982244
+   ],
+   "mass": 497362694798.89703,
+   "density": 2757.8856851905584,
+   "radius": 350.48500807145354,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.730994462966919,
+     0.6798248291015625,
+     0.6213452816009521,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 123,
+   "position": [
+    276607525960.9627,
+    -231040653274.7835
+   ],
+   "velocity": [
+    11382.4965489952,
+    16269.150573590492
+   ],
+   "mass": 4045403591236.783,
+   "density": 3435.1611118763685,
+   "radius": 655.1016780858803,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.534610390663147,
+     0.49718767404556274,
+     0.4544188380241394,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 124,
+   "position": [
+    -90800805828.28172,
+    -468167936223.35876
+   ],
+   "velocity": [
+    15949.402071192506,
+    -2777.3867973247375
+   ],
+   "mass": 1371009822233.2905,
+   "density": 3113.669484388083,
+   "radius": 471.94691204059507,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6227773427963257,
+     0.5791829228401184,
+     0.5293607711791992,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 125,
+   "position": [
+    -58608925250.58475,
+    -311396961395.1853
+   ],
+   "velocity": [
+    20783.189415926077,
+    -3772.0671135932143
+   ],
+   "mass": 554671913985.5791,
+   "density": 2000.0328943133354,
+   "radius": 404.5480784323868,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6829239130020142,
+     0.6351192593574524,
+     0.5804853439331055,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 126,
+   "position": [
+    441335891756.2617,
+    -305888191486.27014
+   ],
+   "velocity": [
+    7693.470629491415,
+    12594.88277815366
+   ],
+   "mass": 1329637900566.0837,
+   "density": 3216.8255019932985,
+   "radius": 462.1033226105849,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5215790867805481,
+     0.48506855964660645,
+     0.4433422386646271,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 127,
+   "position": [
+    353101886655.214,
+    342976742269.1271
+   ],
+   "velocity": [
+    -10297.101357671969,
+    11605.678441672584
+   ],
+   "mass": 3229131683157.1597,
+   "density": 1976.4723042026162,
+   "radius": 730.6378014428544,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4809371531009674,
+     0.44727155566215515,
+     0.4087965786457062,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 128,
+   "position": [
+    -125470207626.61044,
+    410508921543.4454
+   ],
+   "velocity": [
+    -16540.96413415317,
+    -4085.003812060651
+   ],
+   "mass": 984288424917.5046,
+   "density": 3152.9149333946407,
+   "radius": 420.83046472605776,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5668854117393494,
+     0.5272034406661987,
+     0.48185262084007263,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 129,
+   "position": [
+    -203740283871.28128,
+    -292592806715.4833
+   ],
+   "velocity": [
+    13997.616632095638,
+    -12311.614982577948
+   ],
+   "mass": 600348409119.5737,
+   "density": 1606.9705947302282,
+   "radius": 446.7887971190166,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.45325130224227905,
+     0.42152372002601624,
+     0.3852636218070984,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 130,
+   "position": [
+    172039516971.8234,
+    -233569858446.18823
+   ],
+   "velocity": [
+    17669.114935245885,
+    14158.2076632675
+   ],
+   "mass": 512637509160.70917,
+   "density": 2138.6272637173533,
+   "radius": 385.3560874115268,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7370402812957764,
+     0.6854474544525146,
+     0.6264842748641968,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 131,
+   "position": [
+    -268699874989.39154,
+    -221890454171.2192
+   ],
+   "velocity": [
+    14081.510565302326,
+    -15343.376834416818
+   ],
+   "mass": 1402412510398.0042,
+   "density": 2486.051317770034,
+   "radius": 512.5768953429061,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6395511627197266,
+     0.5947825908660889,
+     0.5436185002326965,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 132,
+   "position": [
+    -355291456132.8418,
+    -77148887237.55507
+   ],
+   "velocity": [
+    3953.9728464840177,
+    -18855.825314263835
+   ],
+   "mass": 1602809293898.9622,
+   "density": 2157.3290936648846,
+   "radius": 561.8567647213681,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6161109209060669,
+     0.5729831457138062,
+     0.5236942768096924,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 133,
+   "position": [
+    315590713168.75305,
+    -405295694685.044
+   ],
+   "velocity": [
+    11308.666870998835,
+    10692.040671954279
+   ],
+   "mass": 3829641194121.157,
+   "density": 3062.5920961610973,
+   "radius": 668.3338220188316,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.686885416507721,
+     0.6388034224510193,
+     0.5838526487350464,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 134,
+   "position": [
+    26633424047.64504,
+    362830228310.24146
+   ],
+   "velocity": [
+    -19656.74121412334,
+    3531.8757449859554
+   ],
+   "mass": 8881706709315.918,
+   "density": 1615.1175079867244,
+   "radius": 1094.9675056395781,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7487793564796448,
+     0.6963648200035095,
+     0.6364624500274658,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 135,
+   "position": [
+    -386190841874.456,
+    -278084566650.0055
+   ],
+   "velocity": [
+    9722.411606630112,
+    -12956.047858293126
+   ],
+   "mass": 5962225087774.62,
+   "density": 2591.831548139453,
+   "radius": 818.9128052016694,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.555274486541748,
+     0.5164052844047546,
+     0.47198331356048584,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 136,
+   "position": [
+    68555572460.70869,
+    -353152517620.7391
+   ],
+   "velocity": [
+    17660.35831753805,
+    6007.742286411579
+   ],
+   "mass": 2377168751598.1147,
+   "density": 3023.0212551541626,
+   "radius": 572.5895278359758,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7010891437530518,
+     0.6520128846168518,
+     0.5959258079528809,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 137,
+   "position": [
+    -467937895325.7439,
+    53006845381.19952
+   ],
+   "velocity": [
+    -1722.1974975435842,
+    -16635.58386770953
+   ],
+   "mass": 147303684062.17194,
+   "density": 2352.182945702225,
+   "radius": 246.3492820062754,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6602907180786133,
+     0.6140703558921814,
+     0.5612471103668213,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 138,
+   "position": [
+    -181062922892.6337,
+    421372543725.0644
+   ],
+   "velocity": [
+    -16060.554787829158,
+    -5773.215978946387
+   ],
+   "mass": 6078463583279.622,
+   "density": 2912.4844637699425,
+   "radius": 792.7699822464267,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4939814507961273,
+     0.45940274000167847,
+     0.41988423466682434,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 139,
+   "position": [
+    -290160775964.18585,
+    -201390540261.1416
+   ],
+   "velocity": [
+    11052.941622677026,
+    -16114.096764283935
+   ],
+   "mass": 9403275420679.78,
+   "density": 2662.6108321361244,
+   "radius": 944.700802569474,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5622812509536743,
+     0.5229215621948242,
+     0.47793906927108765,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 140,
+   "position": [
+    134529528461.53574,
+    403067853260.4597
+   ],
+   "velocity": [
+    -17878.108229138208,
+    3890.4606998156587
+   ],
+   "mass": 297420144781.5479,
+   "density": 3394.497155211866,
+   "radius": 275.52992507921186,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7223080992698669,
+     0.671746551990509,
+     0.6139618754386902,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 141,
+   "position": [
+    -299967557252.35675,
+    -150867427009.59125
+   ],
+   "velocity": [
+    9665.043641064258,
+    -18670.030748543864
+   ],
+   "mass": 565612713670.006,
+   "density": 2916.362402494997,
+   "radius": 359.0842479908759,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4750502109527588,
+     0.4417966902256012,
+     0.40379267930984497,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 142,
+   "position": [
+    -30616606725.158405,
+    436338394069.99384
+   ],
+   "velocity": [
+    -16875.22158734579,
+    -1050.384870203442
+   ],
+   "mass": 2571394585360.0522,
+   "density": 2348.4440268948674,
+   "radius": 639.3911695359965,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5246172547340393,
+     0.48789405822753906,
+     0.44592466950416565,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 143,
+   "position": [
+    38693344678.20848,
+    384273149621.9521
+   ],
+   "velocity": [
+    -18563.53237566951,
+    1730.7683031455629
+   ],
+   "mass": 966607600567.0643,
+   "density": 2007.3643531650305,
+   "radius": 486.2337826849272,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.45340609550476074,
+     0.4216676652431488,
+     0.38539519906044006,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 144,
+   "position": [
+    264085037632.86188,
+    -225723322826.74872
+   ],
+   "velocity": [
+    12818.834355809628,
+    13755.806071379979
+   ],
+   "mass": 3033526051092.502,
+   "density": 1737.6358336769044,
+   "radius": 746.9647689128935,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6801584362983704,
+     0.6325473785400391,
+     0.5781347155570984,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 145,
+   "position": [
+    405447586132.95856,
+    -96239142338.3645
+   ],
+   "velocity": [
+    5490.226818453358,
+    17570.599902172667
+   ],
+   "mass": 3105201221870.06,
+   "density": 2862.0788464322686,
+   "radius": 637.4407867386058,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.62501060962677,
+     0.5812598466873169,
+     0.5312590599060059,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 146,
+   "position": [
+    73159392074.64204,
+    373310265854.6062
+   ],
+   "velocity": [
+    -18057.420237039063,
+    4718.340510350277
+   ],
+   "mass": 902463799476.5387,
+   "density": 2071.424178779125,
+   "radius": 470.2809424270324,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.47486740350723267,
+     0.4416266977787018,
+     0.4036372900009155,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 147,
+   "position": [
+    -295092257972.5384,
+    246272540315.30768
+   ],
+   "velocity": [
+    -11708.786303381723,
+    -14717.159731527934
+   ],
+   "mass": 8441994585210.824,
+   "density": 3104.218509513885,
+   "radius": 865.9006359413808,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.45364633202552795,
+     0.42189109325408936,
+     0.38559940457344055,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 148,
+   "position": [
+    275998376729.1521,
+    -102762145031.74916
+   ],
+   "velocity": [
+    7390.25015729077,
+    20772.509381576965
+   ],
+   "mass": 441949625065.7794,
+   "density": 3282.286236062646,
+   "radius": 317.9576191152638,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4630202353000641,
+     0.4306088089942932,
+     0.39356720447540283,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 149,
+   "position": [
+    -518754460173.0993,
+    184439592612.5083
+   ],
+   "velocity": [
+    -4508.097968141254,
+    -13633.870094928727
+   ],
+   "mass": 140473087354.04413,
+   "density": 2005.9803291223943,
+   "radius": 255.69718651813284,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.616156280040741,
+     0.5730253458023071,
+     0.5237328410148621,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 150,
+   "position": [
+    -217658368001.9397,
+    -348138355501.6496
+   ],
+   "velocity": [
+    15359.043516017917,
+    -9349.294254465976
+   ],
+   "mass": 214996238125.4047,
+   "density": 2758.797276765108,
+   "radius": 264.9765783142053,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5150427222251892,
+     0.47898975014686584,
+     0.437786340713501,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 151,
+   "position": [
+    496331573004.5654,
+    -93984120002.01108
+   ],
+   "velocity": [
+    1972.2475792386217,
+    15843.284445806023
+   ],
+   "mass": 1799352116653.098,
+   "density": 2893.850112799555,
+   "radius": 529.481152600833,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6252942681312561,
+     0.5815236568450928,
+     0.5315001606941223,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 152,
+   "position": [
+    -122903968506.763,
+    328193556402.663
+   ],
+   "velocity": [
+    -17823.167330810804,
+    -5275.344790810665
+   ],
+   "mass": 6768753270468.442,
+   "density": 2061.926370020956,
+   "radius": 921.9675603071807,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7376106977462769,
+     0.6859779357910156,
+     0.6269690990447998,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 153,
+   "position": [
+    335426983209.5301,
+    -15586681977.299414
+   ],
+   "velocity": [
+    -36.70656176042187,
+    21044.19213042309
+   ],
+   "mass": 815292616206.764,
+   "density": 1713.5121333412826,
+   "radius": 484.2978844519032,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6360397934913635,
+     0.5915170311927795,
+     0.5406338572502136,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 154,
+   "position": [
+    -258299090451.33652,
+    -241621264348.45316
+   ],
+   "velocity": [
+    12884.740387268339,
+    -14351.522086117204
+   ],
+   "mass": 1966512529466.6575,
+   "density": 2427.3968157358468,
+   "radius": 578.3034415869695,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5664805173873901,
+     0.5268268585205078,
+     0.4815084636211395,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 155,
+   "position": [
+    -305635871554.36115,
+    -232110778137.96844
+   ],
+   "velocity": [
+    9980.781752586445,
+    -15097.524383099282
+   ],
+   "mass": 143043879829.36066,
+   "density": 2220.6901777535677,
+   "radius": 248.674297680133,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7423184514045715,
+     0.6903561353683472,
+     0.6309707164764404,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 156,
+   "position": [
+    -49940880693.07045,
+    440238858618.3557
+   ],
+   "velocity": [
+    -17202.229734504992,
+    -753.2253444581638
+   ],
+   "mass": 116046463038.16786,
+   "density": 2572.1927359700203,
+   "radius": 220.84111465338663,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5339290499687195,
+     0.49655401706695557,
+     0.4538397192955017,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 157,
+   "position": [
+    12199052610.526213,
+    -446494040867.25854
+   ],
+   "velocity": [
+    16709.324551036956,
+    -1331.6171594423583
+   ],
+   "mass": 2341328510791.5513,
+   "density": 2041.9152895919979,
+   "radius": 649.2999076219385,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4987850785255432,
+     0.4638701379299164,
+     0.4239673316478729,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 158,
+   "position": [
+    437540465272.0502,
+    132526125729.82413
+   ],
+   "velocity": [
+    -4806.173124731002,
+    16378.063584128575
+   ],
+   "mass": 7604377049497.267,
+   "density": 3399.5998282916844,
+   "radius": 811.3017476457426,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5749917030334473,
+     0.5347422957420349,
+     0.4887429475784302,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 159,
+   "position": [
+    -88540155384.20183,
+    481431347173.1129
+   ],
+   "velocity": [
+    -15686.79200182866,
+    -4340.8552984133885
+   ],
+   "mass": 686255869260.6234,
+   "density": 1665.4968303628266,
+   "radius": 461.61992985481385,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7298185229301453,
+     0.6787312030792236,
+     0.6203457713127136,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 160,
+   "position": [
+    -52677599919.323265,
+    -300414761123.3745
+   ],
+   "velocity": [
+    21336.666692112063,
+    -2342.96986257172
+   ],
+   "mass": 213633090763.01758,
+   "density": 1552.7339531108737,
+   "radius": 320.2537975272438,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5733765363693237,
+     0.5332401990890503,
+     0.4873700737953186,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 161,
+   "position": [
+    189203623948.44366,
+    393744741573.0855
+   ],
+   "velocity": [
+    -14314.389739244758,
+    8346.958005868337
+   ],
+   "mass": 9430880858323.537,
+   "density": 3470.5721056088805,
+   "radius": 865.6736381555595,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.49512505531311035,
+     0.46046629548072815,
+     0.4208562970161438,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 162,
+   "position": [
+    413965922178.3172,
+    -17296659029.40882
+   ],
+   "velocity": [
+    1946.4079902934775,
+    16969.574205943227
+   ],
+   "mass": 610912335803.5417,
+   "density": 3439.828793052584,
+   "radius": 348.6993619052557,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6987492442131042,
+     0.6498367786407471,
+     0.5939368605613708,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 163,
+   "position": [
+    -218080904354.3457,
+    216936617339.80658
+   ],
+   "velocity": [
+    -13318.599813568177,
+    -16716.801207531877
+   ],
+   "mass": 865737679061.5613,
+   "density": 1573.643732815981,
+   "radius": 508.3120805179821,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5744458436965942,
+     0.5342346429824829,
+     0.48827898502349854,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 164,
+   "position": [
+    -272004769613.85068,
+    176954202314.13385
+   ],
+   "velocity": [
+    -11113.991471782123,
+    -16947.105365525575
+   ],
+   "mass": 141487514704.5248,
+   "density": 3229.444744531065,
+   "radius": 218.69249709758205,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6575143337249756,
+     0.6114883422851563,
+     0.5588871836662292,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 165,
+   "position": [
+    -135810301948.91115,
+    410170920111.83795
+   ],
+   "velocity": [
+    -15960.589995208029,
+    -7985.078447378749
+   ],
+   "mass": 9846313580888.664,
+   "density": 3326.331497170031,
+   "radius": 890.7172062609304,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6166295409202576,
+     0.5734654664993286,
+     0.5241351127624512,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 166,
+   "position": [
+    -280593901665.346,
+    450332918942.2197
+   ],
+   "velocity": [
+    -12351.029733331166,
+    -8579.457899743677
+   ],
+   "mass": 3267099759049.7676,
+   "density": 3199.2947799153626,
+   "radius": 624.7024026896227,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5633551478385925,
+     0.5239202976226807,
+     0.47885188460350037,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 167,
+   "position": [
+    -352555255234.48895,
+    -22325292166.0385
+   ],
+   "velocity": [
+    -93.40599633173852,
+    -19394.473782358713
+   ],
+   "mass": 181267035665.21246,
+   "density": 2002.884864807129,
+   "radius": 278.5210857638657,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7362152934074402,
+     0.6846802234649658,
+     0.6257830262184143,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 168,
+   "position": [
+    275073274691.2343,
+    -227063788904.24875
+   ],
+   "velocity": [
+    12652.240000195878,
+    14465.547232044253
+   ],
+   "mass": 5707439610009.831,
+   "density": 2843.401364982128,
+   "radius": 782.5369428751837,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6770997643470764,
+     0.6297028064727783,
+     0.5755348205566406,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 169,
+   "position": [
+    -214993140434.47342,
+    -311070226933.9414
+   ],
+   "velocity": [
+    15496.576304038326,
+    -9898.438878529632
+   ],
+   "mass": 168700040685.53284,
+   "density": 1544.3694768473506,
+   "radius": 296.54580820444977,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6514719724655151,
+     0.605868935585022,
+     0.5537511706352234,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 170,
+   "position": [
+    480725412489.42334,
+    56493639037.23487
+   ],
+   "velocity": [
+    -1848.4240463377894,
+    15818.758464769546
+   ],
+   "mass": 4599842624383.688,
+   "density": 2540.327009744942,
+   "radius": 756.1156829454151,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.54233318567276,
+     0.504369854927063,
+     0.4609832167625427,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 171,
+   "position": [
+    -284046594444.5058,
+    -370714280719.6559
+   ],
+   "velocity": [
+    14413.115344598993,
+    -9507.687128572185
+   ],
+   "mass": 1323963290556.7725,
+   "density": 1676.816447172314,
+   "radius": 573.3686407512789,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7129960656166077,
+     0.6630863547325134,
+     0.6060466766357422,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 172,
+   "position": [
+    164023551590.51508,
+    288759313286.14197
+   ],
+   "velocity": [
+    -18267.040455178274,
+    8402.160932918616
+   ],
+   "mass": 912203948107.7222,
+   "density": 1557.5653528794646,
+   "radius": 519.0219042751785,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.576160728931427,
+     0.535829484462738,
+     0.4897366464138031,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 173,
+   "position": [
+    -431520026445.0216,
+    -28212618660.651405
+   ],
+   "velocity": [
+    2753.0359546389445,
+    -17289.885404882345
+   ],
+   "mass": 2559525877056.1265,
+   "density": 3110.0893365219235,
+   "radius": 581.3433162607944,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5138892531394958,
+     0.47791701555252075,
+     0.4368058741092682,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 174,
+   "position": [
+    290089463878.7459,
+    38145280133.7592
+   ],
+   "velocity": [
+    -4128.972315591297,
+    21615.59540138722
+   ],
+   "mass": 9139563307183.592,
+   "density": 2201.1751108802855,
+   "radius": 997.0740518695061,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.632426381111145,
+     0.588156521320343,
+     0.5375624299049377,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 175,
+   "position": [
+    88077763475.19966,
+    425040242210.43195
+   ],
+   "velocity": [
+    -16753.530841644762,
+    2976.9528026338103
+   ],
+   "mass": 749807628851.0736,
+   "density": 1682.0041770115495,
+   "radius": 473.8905610484969,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7212476134300232,
+     0.6707602739334106,
+     0.613060474395752,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 176,
+   "position": [
+    393212668381.51044,
+    125762293577.31374
+   ],
+   "velocity": [
+    -6732.239531927767,
+    16396.49739252049
+   ],
+   "mass": 797665636760.7761,
+   "density": 3067.3060226254165,
+   "radius": 395.96644896117266,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7231413722038269,
+     0.6725214719772339,
+     0.6146701574325562,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 177,
+   "position": [
+    -107942641549.39313,
+    -426867343514.2902
+   ],
+   "velocity": [
+    15965.605362352808,
+    -4917.899608971135
+   ],
+   "mass": 5305513396596.455,
+   "density": 2895.2837362885475,
+   "radius": 759.1295406075837,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7348561882972717,
+     0.6834162473678589,
+     0.6246277689933777,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 178,
+   "position": [
+    416459276659.56915,
+    -222921758573.31363
+   ],
+   "velocity": [
+    6928.887895121411,
+    15382.693168367496
+   ],
+   "mass": 4832622039064.193,
+   "density": 2484.232578892261,
+   "radius": 774.403527625421,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6806753277778625,
+     0.6330280303955078,
+     0.5785740613937378,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 179,
+   "position": [
+    -185808456223.64835,
+    267029808792.68668
+   ],
+   "velocity": [
+    -17293.006708033707,
+    -10291.99909958038
+   ],
+   "mass": 9121476462303.072,
+   "density": 2741.6113638319075,
+   "radius": 926.0978592799713,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5977854132652283,
+     0.5559404492378235,
+     0.5081176161766052,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 180,
+   "position": [
+    -176287348368.98294,
+    -399494086505.4466
+   ],
+   "velocity": [
+    15659.03416726435,
+    -7360.174103051683
+   ],
+   "mass": 1443111441761.587,
+   "density": 1980.291239451617,
+   "radius": 558.2482858011679,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5524689555168152,
+     0.5137961506843567,
+     0.4695986211299896,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 181,
+   "position": [
+    -291944169541.57715,
+    -260165695825.85083
+   ],
+   "velocity": [
+    12277.288487290354,
+    -14003.17506288243
+   ],
+   "mass": 180339839758.85944,
+   "density": 2669.5322166197,
+   "radius": 252.65193839512733,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4955708086490631,
+     0.460880845785141,
+     0.42123520374298096,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 182,
+   "position": [
+    -438717673551.7249,
+    -163420041115.4489
+   ],
+   "velocity": [
+    4764.269326617482,
+    -15394.575705455796
+   ],
+   "mass": 229157746799.7437,
+   "density": 1863.760161679238,
+   "radius": 308.4740508250029,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6589504480361938,
+     0.6128239035606384,
+     0.5601078867912292,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 183,
+   "position": [
+    124268205694.16086,
+    -496957951290.3235
+   ],
+   "velocity": [
+    15233.649298479728,
+    2196.526324160746
+   ],
+   "mass": 886999293225.5463,
+   "density": 2530.47211188823,
+   "radius": 437.39891665042893,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6502673029899597,
+     0.6047486066818237,
+     0.552727222442627,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 184,
+   "position": [
+    201467999084.51886,
+    244396158394.44296
+   ],
+   "velocity": [
+    -16649.109885205027,
+    13305.663722590143
+   ],
+   "mass": 280348437274.37885,
+   "density": 1581.7372286692262,
+   "radius": 348.46438542031353,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6965371966362,
+     0.6477795839309692,
+     0.5920566320419312,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 185,
+   "position": [
+    -365581013601.27527,
+    -60320375642.62192
+   ],
+   "velocity": [
+    2407.4026008357223,
+    -18998.2651700656
+   ],
+   "mass": 225954492802.93048,
+   "density": 1563.6093714274466,
+   "radius": 325.5377586732694,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4766107499599457,
+     0.4432480037212372,
+     0.4051191508769989,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 186,
+   "position": [
+    -224765099549.9023,
+    -364622005864.2827
+   ],
+   "velocity": [
+    14632.778462646356,
+    -8547.567264384577
+   ],
+   "mass": 515208442006.4632,
+   "density": 1912.6674351282418,
+   "radius": 400.63753261542604,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.718265175819397,
+     0.6679866313934326,
+     0.6105254292488098,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 187,
+   "position": [
+    -393372840706.3217,
+    -25169582773.42573
+   ],
+   "velocity": [
+    166.80349092345853,
+    -17898.606769759732
+   ],
+   "mass": 2403198576381.7397,
+   "density": 2143.165540881455,
+   "radius": 644.4884078997471,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4617936313152313,
+     0.4294680953025818,
+     0.3925246000289917,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 188,
+   "position": [
+    331701221516.9006,
+    -225665421544.78015
+   ],
+   "velocity": [
+    11135.337748757811,
+    15018.965624057115
+   ],
+   "mass": 2374485067432.6846,
+   "density": 1663.5180627927184,
+   "radius": 698.4753825223692,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6034970879554749,
+     0.5612522959709167,
+     0.5129725337028503,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 189,
+   "position": [
+    347983014582.1767,
+    -10955915887.930248
+   ],
+   "velocity": [
+    -1591.2958303467071,
+    20238.48020928313
+   ],
+   "mass": 132481712318.90675,
+   "density": 1505.1900520920753,
+   "radius": 275.9467783011329,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5330632925033569,
+     0.4957488775253296,
+     0.45310381054878235,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 190,
+   "position": [
+    -211609846518.81284,
+    -392089029075.72174
+   ],
+   "velocity": [
+    15369.245166817947,
+    -8084.072494655702
+   ],
+   "mass": 1565150710455.6038,
+   "density": 1869.0420370548964,
+   "radius": 584.722081244043,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7458770871162415,
+     0.6936656832695007,
+     0.633995532989502,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 191,
+   "position": [
+    38632652536.14917,
+    -473467423499.70996
+   ],
+   "velocity": [
+    16817.262739360245,
+    478.877432544743
+   ],
+   "mass": 931206452543.5305,
+   "density": 1972.2330630756915,
+   "radius": 483.05848028490675,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6354764103889465,
+     0.5909930467605591,
+     0.5401549935340881,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 192,
+   "position": [
+    315482084346.79846,
+    240384856273.5126
+   ],
+   "velocity": [
+    -12166.869049057714,
+    13590.80622943132
+   ],
+   "mass": 2760781983286.272,
+   "density": 2994.94188092649,
+   "radius": 603.7424339750977,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.46870240569114685,
+     0.4358932375907898,
+     0.3983970582485199,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 193,
+   "position": [
+    123902912493.83228,
+    300262590518.2771
+   ],
+   "velocity": [
+    -18903.955917423787,
+    8048.109118940133
+   ],
+   "mass": 2671155458958.179,
+   "density": 2874.3309983983636,
+   "radius": 605.3751534579999,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7185620665550232,
+     0.6682627201080322,
+     0.6107777953147888,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 194,
+   "position": [
+    -175269005702.4069,
+    346076591646.9803
+   ],
+   "velocity": [
+    -16026.899338163768,
+    -10181.671265981357
+   ],
+   "mass": 115065284723.31139,
+   "density": 1714.3440153449774,
+   "radius": 252.10758399706452,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.710164487361908,
+     0.6604529619216919,
+     0.6036398410797119,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 195,
+   "position": [
+    149434835934.37042,
+    -386967345944.8142
+   ],
+   "velocity": [
+    16178.195284360763,
+    5836.679461848933
+   ],
+   "mass": 305450620866.07477,
+   "density": 1709.738343488425,
+   "radius": 349.3876774595119,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5307729840278625,
+     0.4936188757419586,
+     0.4511570632457733,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 196,
+   "position": [
+    249457017194.8314,
+    196546070961.77463
+   ],
+   "velocity": [
+    -13017.929770914096,
+    15660.390200186217
+   ],
+   "mass": 1342549113160.5732,
+   "density": 2144.1583298146725,
+   "radius": 530.7152580021269,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7022129893302917,
+     0.6530581116676331,
+     0.5968810319900513,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 197,
+   "position": [
+    -164880021263.98285,
+    371473523026.8627
+   ],
+   "velocity": [
+    -16943.001466633574,
+    -6523.500352425259
+   ],
+   "mass": 173589824980.49896,
+   "density": 1966.4328210055828,
+   "radius": 276.2181298826074,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7171581983566284,
+     0.6669571399688721,
+     0.6095845103263855,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 198,
+   "position": [
+    435066957241.5962,
+    -128675659187.64716
+   ],
+   "velocity": [
+    5634.300904191895,
+    15734.07140100023
+   ],
+   "mass": 513107779163.30664,
+   "density": 3078.3424684777856,
+   "radius": 341.4032768844734,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6446468234062195,
+     0.5995215773582458,
+     0.5479497909545898,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 199,
+   "position": [
+    419399727365.66455,
+    -58739304862.45964
+   ],
+   "velocity": [
+    2425.2501949846787,
+    17388.82007477662
+   ],
+   "mass": 1186350668112.6313,
+   "density": 2973.644951824099,
+   "radius": 456.6797824957412,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6260523200035095,
+     0.5822286605834961,
+     0.5321444869041443,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 200,
+   "position": [
+    -117307490861.98595,
+    407544235754.7194
+   ],
+   "velocity": [
+    -16140.314577310419,
+    -5124.0153791448065
+   ],
+   "mass": 1345603438601.7754,
+   "density": 1755.1606083288789,
+   "radius": 567.7675123134659,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5636317729949951,
+     0.5241775512695313,
+     0.4790870249271393,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 201,
+   "position": [
+    -313463609634.4365,
+    -368051753411.42194
+   ],
+   "velocity": [
+    11981.696739343293,
+    -11322.49622324668
+   ],
+   "mass": 1958098276940.2148,
+   "density": 2715.110450517386,
+   "radius": 556.3133195788616,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6212334632873535,
+     0.577747106552124,
+     0.5280484557151794,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 202,
+   "position": [
+    -351166943781.09546,
+    -347080501923.196
+   ],
+   "velocity": [
+    10639.931146127907,
+    -12488.507298803344
+   ],
+   "mass": 457822313728.2352,
+   "density": 2711.549626663327,
+   "radius": 342.87061237241835,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7301075458526611,
+     0.6790000200271606,
+     0.620591402053833,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 203,
+   "position": [
+    -203644464.68497205,
+    353835731713.2172
+   ],
+   "velocity": [
+    -19355.343813215866,
+    329.4779761457416
+   ],
+   "mass": 202170728139.74338,
+   "density": 2230.713638011366,
+   "radius": 278.6518609734329,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5237873196601868,
+     0.48712220788002014,
+     0.4452192485332489,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 204,
+   "position": [
+    -229088797554.66608,
+    -319168808868.122
+   ],
+   "velocity": [
+    13904.800283940864,
+    -10137.708388459432
+   ],
+   "mass": 149890896915.625,
+   "density": 2070.190338883549,
+   "radius": 258.55848268936086,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.691759467124939,
+     0.643336296081543,
+     0.5879955887794495,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 205,
+   "position": [
+    -55882612112.98526,
+    439768580489.4426
+   ],
+   "velocity": [
+    -17690.199942903942,
+    34.94312673123007
+   ],
+   "mass": 144699656713.99246,
+   "density": 1603.2709488645196,
+   "radius": 278.26419157306253,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6073533892631531,
+     0.5648386478424072,
+     0.5162503719329834,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 206,
+   "position": [
+    -402340897839.78815,
+    179222545427.4712
+   ],
+   "velocity": [
+    -7672.662588652328,
+    -16573.17807368849
+   ],
+   "mass": 9874408244163.44,
+   "density": 1724.0778049454093,
+   "radius": 1109.911972489078,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.7189830541610718,
+     0.6686542630195618,
+     0.6111356019973755,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 207,
+   "position": [
+    536578833222.78436,
+    -7385415877.716219
+   ],
+   "velocity": [
+    1352.0971671054972,
+    14641.456356738998
+   ],
+   "mass": 5382874482764.227,
+   "density": 1510.6000071391463,
+   "radius": 947.5280028667665,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6951216459274292,
+     0.64646315574646,
+     0.5908533930778503,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 208,
+   "position": [
+    41106175198.710625,
+    316599640403.1171
+   ],
+   "velocity": [
+    -20939.490288271067,
+    2509.746639584589
+   ],
+   "mass": 2791207899845.3774,
+   "density": 2837.2864359989762,
+   "radius": 616.97390822948,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6962584257125854,
+     0.6475203633308411,
+     0.591819703578949,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 209,
+   "position": [
+    -251821315410.89273,
+    -285749027464.80145
+   ],
+   "velocity": [
+    15047.742892690694,
+    -12226.681925481136
+   ],
+   "mass": 1390674127845.563,
+   "density": 2453.2389757223427,
+   "radius": 513.4115524208171,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.5339937210083008,
+     0.49661415815353394,
+     0.4538946747779846,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 210,
+   "position": [
+    -278527365423.30634,
+    -200923720955.03012
+   ],
+   "velocity": [
+    12055.739127042847,
+    -15783.322155848016
+   ],
+   "mass": 8629549809575.513,
+   "density": 2147.358471993357,
+   "radius": 986.275685919403,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6632857322692871,
+     0.6168557405471802,
+     0.563792884349823,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 211,
+   "position": [
+    -316546987658.5053,
+    -358357633397.1457
+   ],
+   "velocity": [
+    11733.88212716128,
+    -11038.552526812387
+   ],
+   "mass": 305365145065.75586,
+   "density": 2559.6800497733057,
+   "radius": 305.38548454671377,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4844510555267334,
+     0.4505394995212555,
+     0.4117833971977234,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 212,
+   "position": [
+    -82085950846.53517,
+    372319273168.2233
+   ],
+   "velocity": [
+    -17312.376384835028,
+    -5781.140741817361
+   ],
+   "mass": 149479058184.02866,
+   "density": 2662.476437166333,
+   "radius": 237.53921861354746,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.6018311977386475,
+     0.55970299243927,
+     0.5115565061569214,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  },
+  {
+   "id": 213,
+   "position": [
+    279980120244.90765,
+    221254168382.52295
+   ],
+   "velocity": [
+    -11158.016391484984,
+    16108.548481725993
+   ],
+   "mass": 1161927046213.7917,
+   "density": 2687.7661952748895,
+   "radius": 469.06488420678124,
+   "isStatic": false,
+   "affectsGravity": false,
+   "isBlackHole": false,
+   "collides": true,
+   "haloMass": 0.0,
+   "haloRadius": 0.0,
+   "visuals": {
+    "name": "Asteroid",
+    "type": "Asteroid",
+    "modelingKind": "Approximate",
+    "color": [
+     0.4655470550060272,
+     0.4329587519168854,
+     0.39571499824523926,
+     1.0
+    ],
+    "glowIntensity": 0.0,
+    "temperatureK": 260.0,
+    "modelPath": "",
+    "axialTiltDeg": 177.60000610351563,
+    "spinRateRadPerSec": 0.00040626846021041274,
+    "spinAngleRad": 0.0,
+    "hasRings": false,
+    "modelBodyFraction": 1.0,
+    "isParticle": true
+   }
+  }
+ ]
+}

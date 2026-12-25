@@ -1,0 +1,7 @@
+build/
+dist/
+*.zip
+GravityPlayground-Setup-win64.exe
+
+# Other people's prototypes, kept for reference on the author's computer only: they have no licence.
+legacy/
