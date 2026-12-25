@@ -85,7 +85,7 @@ bool WriteBlenderPackage(const fs::path& folder, const ExportScene& scene, std::
             {"azimuth_deg", track(count, [&](std::size_t k) { return static_cast<double>(body.samples[k].azimuthDeg); })},
             {"tilt_deg", track(count, [&](std::size_t k) { return static_cast<double>(body.samples[k].tiltDeg); })}};
         if (!body.colors.empty()) {
-            constexpr const char* names[] = {"red", "green", "blue", "glow_track"};
+            static constexpr const char* names[] = {"red", "green", "blue", "glow_track"};
             for (int i = 0; i < 4; ++i) j[names[i]] = track(count, [&](std::size_t k) { return static_cast<double>(body.colors[k][i]); });
         }
         bodies.push_back(std::move(j));

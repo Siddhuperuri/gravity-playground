@@ -60,7 +60,7 @@ void addOrbit(const Shown& s, const PhysicsWorld& world, const Camera3D& camera,
         if (path.points.size() > 1) out.paths.push_back(path);
         path.points.clear();
     };
-    constexpr int kHalf = 128;
+    static constexpr int kHalf = 128;
     for (int i = -kHalf; i <= kHalf; ++i) {
         // Closest together at the body, so that the line still meets it when it fills the view.
         const double u = static_cast<double>(i) / kHalf, angle = now + PI * u * u * u;
@@ -98,7 +98,7 @@ void addName(const Shown& s, const Camera3D& camera, float textHeight, std::vect
 }
 
 std::string ShortName(const std::string& name) {
-    constexpr std::size_t kLongest = 28;
+    static constexpr std::size_t kLongest = 28;
     std::string line = name.substr(0, name.find_first_of("\r\n"));
     if (line.size() <= kLongest) return line;
     std::size_t end = kLongest;

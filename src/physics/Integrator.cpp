@@ -97,8 +97,8 @@ bool IsCrowded(const PhysicsWorld& world) {
 }
 
 double StableStep(const PhysicsWorld& world, double maxDt, uint64_t onlyId) {
-    constexpr double kFraction = 0.05;  // of the time per radian: at least 126 steps per orbit
-    constexpr int kMaxHalvings = 40;
+    static constexpr double kFraction = 0.05;  // of the time per radian: at least 126 steps per orbit
+    static constexpr int kMaxHalvings = 40;
 
     const double g = G * world.gravityScale;
     double limit = std::numeric_limits<double>::infinity();

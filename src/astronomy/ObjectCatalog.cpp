@@ -60,7 +60,7 @@ float MinPixelRadius(CelestialType type) {
 }
 
 void AdvanceSpin(CelestialVisuals& visuals, double simSeconds, double realSeconds) {
-    constexpr double kMaxDisplayRate = 1.5;  // radians per real second
+    static constexpr double kMaxDisplayRate = 1.5;  // radians per real second
     const double limit = kMaxDisplayRate * realSeconds;
     const double turn = std::clamp(visuals.spinRateRadPerSec * simSeconds, -limit, limit);
     visuals.spinAngleRad = static_cast<float>(std::fmod(visuals.spinAngleRad + turn, 2.0 * PI));
@@ -87,8 +87,8 @@ double hawkingTemperature(double massKg) { return 6.17e-8 * SOLAR_MASS / massKg;
 
 std::vector<ObjectPreset> build() {
     using T = CelestialType;
-    constexpr auto Physical = ModelingKind::Physical;
-    constexpr auto Approximate = ModelingKind::Approximate;
+    static constexpr auto Physical = ModelingKind::Physical;
+    static constexpr auto Approximate = ModelingKind::Approximate;
 
     // name, category, type, kind, mass, density, colour, glow, temperature, model, tilt, spin
     // A tilt above 90 degrees means retrograde rotation.

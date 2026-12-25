@@ -173,7 +173,7 @@ void Application::commitEdits() {
     const BodyChange& first = changes[0];
     const BodyRecord& record = first.after ? *first.after : *first.before;
     const std::string what = changes.size() > 1 ? std::to_string(changes.size()) + " bodies" : record.visuals ? record.visuals->name : "debris";
-    constexpr const char* kVerbs[] = {"move ", "rotate ", "resize "};
+    static constexpr const char* kVerbs[] = {"move ", "rotate ", "resize "};
     const auto done = controller_.finishedTransform();
     const char* verb = !first.before ? "add " : !first.after ? "delete " : done ? kVerbs[static_cast<int>(*done)] : "edit ";
     if (!first.after) say("Deleted " + what + ". " + settings_.keys.Text(Action::Undo) + " brings it back.");
@@ -922,7 +922,7 @@ bool Application::handleInput(double realDt) {
     UiContext context = this->context();
     if (windowFocused && !ImGui::GetIO().WantTextInput) {
         // The controller sees to these itself, because they act on what is under the pointer.
-        constexpr Action kControllers[] = {Action::PlayPause, Action::SelectTool, Action::LaunchTool, Action::PreviousObject, Action::NextObject,
+        static constexpr Action kControllers[] = {Action::PlayPause, Action::SelectTool, Action::LaunchTool, Action::PreviousObject, Action::NextObject,
                                            Action::NextBody, Action::Follow, Action::Move, Action::Rotate, Action::Scale, Action::SelectAll, Action::Circularize, Action::Duplicate, Action::Delete};
         for (std::size_t i = 0; i < kActionCount && !workstation_.popupWasOpen(); ++i) {
             const Action action = static_cast<Action>(i);

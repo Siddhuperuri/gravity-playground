@@ -11,7 +11,7 @@
 namespace gravity {
 
 OrbitalElements ComputeOrbitalElements(const Body& body, const Body& primary, double gravityScale) {
-    constexpr double kInfinity = std::numeric_limits<double>::infinity();
+    static constexpr double kInfinity = std::numeric_limits<double>::infinity();
     const glm::dvec3 r = body.position - primary.position, v = body.velocity - primary.velocity;
 
     OrbitalElements e;

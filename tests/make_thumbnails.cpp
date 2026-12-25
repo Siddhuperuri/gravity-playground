@@ -29,7 +29,7 @@ void save(const Framebuffer& target, const std::filesystem::path& folder, const 
     glPixelStorei(GL_PACK_ALIGNMENT, 1);
     glReadPixels(0, 0, kDrawn, kDrawn, GL_RGB, GL_UNSIGNED_BYTE, large.data());
     Picture picture{kSize, kSize, std::vector<uint8_t>(kSize * kSize * 3), {}};
-    constexpr int kStep = kDrawn / kSize;
+    static constexpr int kStep = kDrawn / kSize;
     for (int y = 0; y < kSize; ++y) for (int x = 0; x < kSize; ++x) for (int c = 0; c < 3; ++c) {
         int sum = 0;
         for (int j = 0; j < kStep; ++j) for (int i = 0; i < kStep; ++i) sum += large[static_cast<std::size_t>(((kSize - 1 - y) * kStep + j) * kDrawn + x * kStep + i) * 3 + c];

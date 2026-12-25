@@ -29,7 +29,7 @@ std::string tiff(const Picture& p) {
     const auto u16 = [&](uint32_t v) { out.push_back(static_cast<char>(v & 255)); out.push_back(static_cast<char>((v >> 8) & 255)); };
     const auto u32 = [&](uint32_t v) { u16(v & 0xFFFF); u16(v >> 16); };
     const auto entry = [&](uint32_t tag, uint32_t type, uint32_t count, uint32_t value) { u16(tag); u16(type); u32(count); u32(value); };
-    constexpr uint32_t kEntries = 11, kAfter = 8 + 2 + kEntries * 12 + 4, kPixels = kAfter + 6 + 8;
+    static constexpr uint32_t kEntries = 11, kAfter = 8 + 2 + kEntries * 12 + 4, kPixels = kAfter + 6 + 8;
     u32(8);
     u16(kEntries);
     entry(256, 4, 1, static_cast<uint32_t>(p.width));

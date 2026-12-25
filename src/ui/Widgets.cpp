@@ -210,7 +210,7 @@ void SlidingUnderline() {
 }
 
 std::string DurationText(double seconds) {
-    constexpr double kDay = 86400.0, kYear = 365.25 * kDay;
+    static constexpr double kDay = 86400.0, kYear = 365.25 * kDay;
     const struct { double size; const char* unit; } units[] = {
         {1.0e9 * kYear, "billion years"}, {1.0e6 * kYear, "million years"}, {kYear, "years"}, {kDay, "days"},
         {3600.0, "hours"}, {60.0, "minutes"}, {1.0, "s"}};
@@ -224,7 +224,7 @@ std::string DurationText(double seconds) {
 }
 
 std::string DistanceText(double metres) {
-    constexpr double kLightYear = 9.4607e15;
+    static constexpr double kLightYear = 9.4607e15;
     char text[64];
     const double size = std::abs(metres);
     if (size >= 0.1 * kLightYear) std::snprintf(text, sizeof(text), "%.4g light-years", metres / kLightYear);

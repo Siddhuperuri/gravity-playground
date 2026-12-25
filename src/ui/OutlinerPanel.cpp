@@ -174,7 +174,7 @@ void OutlinerPanel::drawGroup(UiContext& c, const Group& group) {
 
 void OutlinerPanel::Draw(UiContext& c) {
     if (ImGui::Begin("Outliner")) {
-        constexpr const char* kNames[] = {"By type", "By collection", "By parent"};
+        static constexpr const char* kNames[] = {"By type", "By collection", "By parent"};
         const float em = ImGui::GetFontSize();
         ImGui::SetNextItemWidth(8.0f * em);
         if (EnumCombo("##grouping", grouping_, kNames)) builtFrame_ = -1000;

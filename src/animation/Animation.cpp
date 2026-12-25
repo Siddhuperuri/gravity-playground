@@ -376,7 +376,7 @@ void MakeCameraPath(AnimationClip& clip, uint64_t id, CameraPath path, int start
         key(channel, 0.0, from, how);
         key(channel, 1.0, to, how);
     };
-    constexpr Interpolation kSteady = Interpolation::Linear, kSoft = Interpolation::EaseInOut;
+    static constexpr Interpolation kSteady = Interpolation::Linear, kSoft = Interpolation::EaseInOut;
     const double height = std::log10(c.heightM), third = amount * std::log10(3.0), turn = c.rotationDeg * PI / 180.0;
     // From straight above, going round an object would only turn the picture.
     const double tilted = std::abs(c.elevationDeg) > 60.0 ? 25.0 : c.elevationDeg;
@@ -396,7 +396,7 @@ void MakeCameraPath(AnimationClip& clip, uint64_t id, CameraPath path, int start
             return glm::dvec3(std::sin(r) * std::cos(e), -std::cos(r) * std::cos(e), std::sin(e));
         };
         const glm::dvec3 eye = c.position + distance * toward(c.rotationDeg, tilted);
-        constexpr int kKeys = 24;
+        static constexpr int kKeys = 24;
         for (int i = 0; i <= kKeys; ++i) {
             const double share = static_cast<double>(i) / kKeys, eased = share * share * (3.0 - 2.0 * share) - 0.5;
             const double rotation = c.rotationDeg + eased * turnBy, elevation = std::clamp(tilted + eased * upBy, -89.0, 89.0);

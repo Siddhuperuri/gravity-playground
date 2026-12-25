@@ -194,7 +194,7 @@ void ViewportController::updateFlight(const Context& c) {
         flying_ = false;
         return;
     }
-    constexpr double kTurnPerPixel = 0.0025;
+    static constexpr double kTurnPerPixel = 0.0025;
     const glm::dvec2 moved = input.GetMousePos() - c.viewportOrigin - lastMouse_;
     c.camera.LookAround(-moved.x * kTurnPerPixel, moved.y * kTurnPerPixel);
     flySpeed_ = std::clamp(flySpeed_ * std::pow(kScrollStep, input.GetScrollDelta().y), 1.0e-6, 1.0e6);
@@ -509,7 +509,7 @@ std::optional<ViewportController::Handle> ViewportController::handleAt(const Con
 }
 
 void ViewportController::drawGizmo(ImDrawList& list, const Camera3D& camera, const PhysicsWorld& world, glm::vec2 origin) const {
-    constexpr ImU32 colors[] = {IM_COL32(255, 110, 110, 255), IM_COL32(120, 220, 120, 255), IM_COL32(120, 170, 255, 255)};
+    static constexpr ImU32 colors[] = {IM_COL32(255, 110, 110, 255), IM_COL32(120, 220, 120, 255), IM_COL32(120, 170, 255, 255)};
     const char* names[] = {"X", "Y", "Z"};
     const std::optional<TransformKind> kind = transform_ ? transform_->kind : gizmo;
     const Body* body = find(world, selectedId);

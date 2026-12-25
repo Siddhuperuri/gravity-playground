@@ -178,7 +178,7 @@ void InspectorPanel::drawAppearance(CelestialVisuals& visuals) {
     SliderFloat("##visualScale", &visuals.visualScale, 0.1f, 1000.0f, "%.3g x real", ImGuiSliderFlags_Logarithmic | ImGuiSliderFlags_AlwaysClamp);
     if (ImGui::IsItemHovered()) ImGui::SetTooltip("Only how large it looks. Physics keeps the real radius.");
 
-    constexpr const char* kNoModel = "None (2D Procedural)";
+    static constexpr const char* kNoModel = "None (2D Procedural)";
     FieldLabel("3D Model");
     if (ImGui::BeginCombo("##model", visuals.modelPath.empty() ? kNoModel : visuals.modelPath.c_str())) {
         if (ImGui::IsWindowAppearing()) models_ = DiscoverAvailableModels();

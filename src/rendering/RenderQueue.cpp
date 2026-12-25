@@ -250,7 +250,7 @@ bool RenderQueue::drawSubframe(RenderJob& job, double frame, int width, int heig
         if (const auto found = clip.EvaluateCamera(clip.CameraAt(frame), at, world)) camera = *found;
     }
     // Lines, dots and the sizes at which models appear are meant for a window of ordinary height.
-    constexpr int kViewHeight = 1080;
+    static constexpr int kViewHeight = 1080;
     const Camera3D view = ViewOf(camera, std::max(static_cast<int>(std::lround(static_cast<double>(kViewHeight) * width / height)), 1), kViewHeight);
 
     RenderOptions o;

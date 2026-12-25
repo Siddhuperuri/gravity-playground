@@ -67,7 +67,7 @@ std::string WhatIfText(WhatIf what, const PhysicsWorld& world, const VisualsMap&
 }
 
 const char* WhatIfHint(WhatIf what) {
-    constexpr const char* kHints[] = {
+    static constexpr const char* kHints[] = {
         "Everything flies on in a straight line. Moons stay with their planets.",
         "It keeps its mass, so no orbit changes. Only the light goes out.",
         "Orbits become narrow ellipses that dip far inwards.",

@@ -26,7 +26,7 @@ namespace gravity {
 namespace {
 
 std::string elapsedText(double seconds) {
-    constexpr double kDay = 86400.0, kYear = 365.25 * kDay;
+    static constexpr double kDay = 86400.0, kYear = 365.25 * kDay;
     char text[64];
     if (seconds < kDay) std::snprintf(text, sizeof(text), "%.1f s", seconds);
     else if (seconds < 2.0 * kYear) std::snprintf(text, sizeof(text), "%.1f days", seconds / kDay);
@@ -781,7 +781,7 @@ void MainWorkstationUI::drawSkyDate(UiContext& c) {
     ImGui::PushTextWrapPos(27.0f * em);
     ImGui::TextUnformatted("Puts the planets and the Moon where they were, or will be, at noon (UTC) on this day.");
     ImGui::PopTextWrapPos();
-    constexpr const char* kMonths[] = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
+    static constexpr const char* kMonths[] = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
     const auto field = [em](const char* label, float width) {
         ImGui::BeginGroup();
         ImGui::AlignTextToFramePadding();  // level with its neighbours
@@ -805,7 +805,7 @@ void MainWorkstationUI::drawSkyDate(UiContext& c) {
     sky_.day = std::clamp(sky_.day, 1, DaysInMonth(sky_.year, sky_.month));
     ImGui::TextDisabled("From 1800 to 2050.");
     ImGui::SeparatorText("Days to remember");
-    constexpr struct { const char* name; CalendarDate date; } kDays[] = {
+    static constexpr struct { const char* name; CalendarDate date; } kDays[] = {
         {"Today", {}}, {"Apollo 11 lands on the Moon", {1969, 7, 20}}, {"Voyager 1 sets off", {1977, 9, 5}},
         {"Jupiter and Saturn meet in our sky", {2020, 12, 21}}, {"Total eclipse over North America", {2024, 4, 8}}};
     for (const auto& d : kDays) {

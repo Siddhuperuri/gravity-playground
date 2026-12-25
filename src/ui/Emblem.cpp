@@ -17,7 +17,7 @@ ImU32 Blend(ImU32 from, ImU32 to, float amount) {
 }
 
 void DrawGlow(ImDrawList& list, ImVec2 centre, float radius, ImU32 color) {
-    constexpr int kCorners = 24;
+    static constexpr int kCorners = 24;
     const ImVec2 uv = ImGui::GetFontTexUvWhitePixel();
     list.PrimReserve(3 * kCorners, kCorners + 1);
     const unsigned first = list._VtxCurrentIdx;
@@ -49,7 +49,7 @@ void DrawEmblem(ImDrawList& list, ImVec2 c, float size, float drawn, float pulse
     const ImU32 blue = Fade(IM_COL32(0x38, 0x78, 0xF6, 255), opacity), light = Fade(IM_COL32(0x7D, 0xE2, 0xFF, 255), opacity), star = IM_COL32(0xFF, 0xC4, 0x54, 255);
     const float path = std::min(drawn / 0.85f, 1.0f), bar = std::clamp((drawn - 0.85f) / 0.15f, 0.0f, 1.0f);
     if (path > 0.01f) {
-        constexpr float kFrom = -0.733f, kSweep = -(2.0f * IM_PI - 0.733f);  // anticlockwise, from thin to thick
+        static constexpr float kFrom = -0.733f, kSweep = -(2.0f * IM_PI - 0.733f);  // anticlockwise, from thin to thick
         const int steps = std::max(static_cast<int>(80.0f * path), 2);
         // A strip with a soft edge on either side, coloured from the upper left to the lower right.
         const ImVec2 uv = ImGui::GetFontTexUvWhitePixel();

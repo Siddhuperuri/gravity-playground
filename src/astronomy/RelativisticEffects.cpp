@@ -72,8 +72,8 @@ void ApplyCompactBinaryInspiral(PhysicsWorld& world, const VisualsMap& visuals, 
 }
 
 void CheckTidalDisruption(PhysicsWorld& world, VisualsMap& visuals, bool enabled) {
-    constexpr int kPieces = 32;
-    constexpr double kMinMass = 1.0e15;  // kg; smaller rocks are held together by strength, not gravity
+    static constexpr int kPieces = 32;
+    static constexpr double kMinMass = 1.0e15;  // kg; smaller rocks are held together by strength, not gravity
     if (!enabled) return;
     std::vector<Body> doomed;
     for (const std::size_t index : compactObjects(world, visuals)) {

@@ -460,7 +460,7 @@ void threeBody(Builder& b) {
 }
 
 void restrictedThreeBody(Builder& b) {
-    constexpr double kShare = 0.012277471, kStart = 0.994, kSpeed = -2.00158510637908252240537862224, kPeriod = 17.0652165601579625588917206249;  // Arenstorf, 1963
+    static constexpr double kShare = 0.012277471, kStart = 0.994, kSpeed = -2.00158510637908252240537862224, kPeriod = 17.0652165601579625588917206249;  // Arenstorf, 1963
     const double distance = 3.844e8, d = distance * b.params.scaleMultiplier;
     ObjectPreset earth = catalog("Earth"), moon = catalog("Moon");
     moon.modelingKind = ModelingKind::Approximate;

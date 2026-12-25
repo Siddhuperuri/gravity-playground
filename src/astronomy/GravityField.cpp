@@ -68,7 +68,7 @@ LagrangePoints ComputeLagrangePoints(const Body& primary, const Body& secondary)
         }
         return 0.5 * (low + high);
     };
-    constexpr double kNear = 1.0e-9;
+    static constexpr double kNear = 1.0e-9;
     const glm::dvec3 apart = secondary.position - primary.position;
     const glm::dvec3 centre = primary.position + mu * apart;
     const glm::dvec3 across = glm::length(apart) * Sideways(apart, secondary.velocity - primary.velocity);

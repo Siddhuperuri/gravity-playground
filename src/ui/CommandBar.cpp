@@ -75,7 +75,7 @@ void WindowButtons::Reserve(Caption& caption) const {
 
 // The usual workspaces side by side, the others behind the last one. Without room there is only that one.
 bool CommandBar::workspaces(UiContext& c, bool room) {
-    constexpr LayoutPreset kUsual[] = {LayoutPreset::General, LayoutPreset::PhysicsLab, LayoutPreset::Animation};
+    static constexpr LayoutPreset kUsual[] = {LayoutPreset::General, LayoutPreset::PhysicsLab, LayoutPreset::Animation};
     const float height = ImGui::GetFrameHeight(), em = ImGui::GetFontSize();
     ImDrawList& list = *ImGui::GetWindowDrawList();
     const ImVec2 start = ImGui::GetCursorScreenPos();

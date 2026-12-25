@@ -104,7 +104,7 @@ void CameraEditorPanel::drawCamera(UiContext& c, SceneCamera& camera) {
     ImGui::SeparatorText("Ready-made move");
     FieldLabel("Move");
     EnumCombo("##path", path_, kCameraPathNames);
-    constexpr const char* kAbout[] = {"Once around the selected or followed body.", "Comes closer.", "Moves away.", "Flies low and straight ahead through the scene.",
+    static constexpr const char* kAbout[] = {"Once around the selected or followed body.", "Comes closer.", "Moves away.", "Flies low and straight ahead through the scene.",
                                       "Follows the selected body and drifts past it.", "Stands still and looks from one side to the other.", "Stands still and looks up.",
                                       "Twice around, sinking and coming closer.", "Sweeps in from far above to just over the orbits."};
     if (ImGui::IsItemHovered()) ImGui::SetTooltip("%s", kAbout[static_cast<int>(path_)]);

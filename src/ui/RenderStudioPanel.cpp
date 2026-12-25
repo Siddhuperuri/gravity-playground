@@ -71,7 +71,7 @@ void RenderStudioPanel::drawOutput(UiContext& c) {
     Checkbox("Lock", &lockAspect_);
     tip("Keeps the shape of the picture when one side changes.");
     FieldLabel("Frame rate");
-    constexpr int kRates[] = {24, 25, 30, 60};
+    static constexpr int kRates[] = {24, 25, 30, 60};
     if (ImGui::BeginCombo("##fps", (std::to_string(s.fps) + " FPS").c_str())) {
         for (const int fps : kRates) if (ImGui::Selectable((std::to_string(fps) + " FPS").c_str(), fps == s.fps)) s.fps = fps;
         ImGui::EndCombo();
@@ -100,7 +100,7 @@ void RenderStudioPanel::drawOutput(UiContext& c) {
 void RenderStudioPanel::drawQuality(UiContext& c) {
     RenderSettings& s = c.settings.render;
     FieldLabel("Anti-aliasing");
-    constexpr int kSamples[] = {0, 2, 4, 8};
+    static constexpr int kSamples[] = {0, 2, 4, 8};
     if (ImGui::BeginCombo("##msaa", s.msaaSamples ? (std::to_string(s.msaaSamples) + "x MSAA").c_str() : "Off")) {
         for (const int n : kSamples) if (ImGui::Selectable(n ? (std::to_string(n) + "x MSAA").c_str() : "Off", n == s.msaaSamples)) s.msaaSamples = n;
         ImGui::EndCombo();
@@ -109,7 +109,7 @@ void RenderStudioPanel::drawQuality(UiContext& c) {
     SliderFloat("##super", &s.supersampling, 1.0f, 2.0f, "%.2f x", ImGuiSliderFlags_AlwaysClamp);
     tip("Draws larger and scales down. Smoother, but twice the side takes four times the work.");
     FieldLabel("Textures");
-    constexpr const char* kTextures[] = {"Low", "Medium", "Full"};
+    static constexpr const char* kTextures[] = {"Low", "Medium", "Full"};
     Combo("##textures", &s.textureQuality, kTextures, 3);
     FieldLabel("Motion blur");
     SliderInt("##blur", &s.motionBlurSamples, 1, 64, s.motionBlurSamples > 1 ? "%d pictures per frame" : "Off", ImGuiSliderFlags_AlwaysClamp);

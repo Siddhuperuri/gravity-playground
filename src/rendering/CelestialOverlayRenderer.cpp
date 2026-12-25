@@ -113,7 +113,7 @@ CelestialOverlayRenderer::CelestialOverlayRenderer()
       quad_(GlHandle<GlObject::Buffer>::Create()),
       instances_(GlHandle<GlObject::Buffer>::Create()),
       noise_(GlHandle<GlObject::Texture>::Create()) {
-    constexpr int kNoiseSize = 256;
+    static constexpr int kNoiseSize = 256;
     Random random(1);
     std::vector<unsigned char> noise(kNoiseSize * kNoiseSize);
     for (unsigned char& value : noise) value = static_cast<unsigned char>(random.Uniform(0.0, 256.0));

@@ -142,7 +142,7 @@ void Tour::next(const PhysicsWorld& world, const VisualsMap& visuals) {
 }
 
 double Tour::SpeedFactor(double timeScale) const {
-    constexpr double kGentle = 3600.0;  // an hour per second
+    static constexpr double kGentle = 3600.0;  // an hour per second
     return active() && timeScale > kGentle ? kGentle / timeScale : 1.0;
 }
 
@@ -169,7 +169,7 @@ bool Tour::Update(const PhysicsWorld& world, const VisualsMap& visuals, Camera3D
     const double t = ease(time_ / kFlight), w0 = from_.width, w1 = to_.width, distance = glm::length(to_.at - from_.at);
     double part = t, width = w0 * std::pow(w1 / w0, t);
     if (distance > 1.0e-3 * std::max(w0, w1)) {
-        constexpr double kRho2 = 2.0;
+        static constexpr double kRho2 = 2.0;
         const double rho = std::sqrt(kRho2), spread = kRho2 * kRho2 * distance * distance;
         const double r0 = -std::asinh((w1 * w1 - w0 * w0 + spread) / (2.0 * w0 * kRho2 * distance));
         const double r1 = -std::asinh((w1 * w1 - w0 * w0 - spread) / (2.0 * w1 * kRho2 * distance));

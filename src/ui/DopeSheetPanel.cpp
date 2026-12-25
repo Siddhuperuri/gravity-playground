@@ -85,7 +85,7 @@ void DopeSheetPanel::drawToolbar(UiContext& c, AnimationUi& ui) {
         c.timeline.frame = std::clamp<double>(c.timeline.frame, range[0], range[1]);
     }
     SameLineIfFits(5.5f * em);
-    constexpr int kRates[] = {24, 30, 60};
+    static constexpr int kRates[] = {24, 30, 60};
     ImGui::SetNextItemWidth(5.0f * em);
     if (ImGui::BeginCombo("##fps", (std::to_string(c.clip.fps) + " FPS").c_str())) {
         for (const int fps : kRates) if (ImGui::Selectable((std::to_string(fps) + " FPS").c_str(), fps == c.clip.fps)) c.clip.fps = fps;

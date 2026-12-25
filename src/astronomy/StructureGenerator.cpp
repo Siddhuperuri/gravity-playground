@@ -195,7 +195,7 @@ void tumble(Cloud& cloud, Random& random) {
 
 // Small galaxies that circle their shared centre too slowly to stay apart, so they fall together and merge.
 Cloud galaxyGathering(int galaxies, int count, double radius, double softening, Random& random) {
-    constexpr double kGalaxySolarMasses = 2.0e10;
+    static constexpr double kGalaxySolarMasses = 2.0e10;
     struct Site { glm::dvec3 position; bool spiral; };
     std::vector<Site> sites;
     const double spacing = 1.1 * radius / std::cbrt(static_cast<double>(galaxies));
@@ -256,7 +256,7 @@ Cloud cosmicWeb(int count, int voids, double radius, double clumping, Random& ra
     // The two nearest centres, then how much further away the third is.
     struct Nearest { std::array<glm::dvec3, 2> centre; std::array<double, 3> distance; };
     const auto nearest = [&](const glm::dvec3& p) {
-        constexpr double kFar = std::numeric_limits<double>::infinity();
+        static constexpr double kFar = std::numeric_limits<double>::infinity();
         Nearest n{{}, {kFar, kFar, kFar}};
         for (const glm::dvec3& c : centres) {
             const double d = glm::length(p - c);
